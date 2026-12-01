@@ -1,0 +1,21 @@
+# Le Stagiaire SCP / The SCP Intern — dépôt de production (privé)
+
+Ce dépôt est la **source de vérité** du projet. La méthode complète (charte, voix, structure d'épisode, légendes,
+publication) est dans la skill **stagiaire-scp-charte** : la lire avant toute action.
+
+## Contenu
+- `etat/suivi.csv` — `jour;scp;langue;fichier;tiktok;instagram;youtube;duree` (une ligne par langue).
+- `etat/demandes.csv` — `date;plateforme;scp;nb;exemple` (SCP demandés en commentaire, 6 plateformes).
+- `videos/` — épisodes **produits mais pas encore programmés partout** : `jourNN-scpXXX-fr.mp4/.txt`, `-en.mp4/.txt`.
+  MP4 compressés < 24 Mo (limite des transferts vers le PC). Supprimés du dépôt une fois programmés sur les 3 plateformes.
+- `outils/` — scripts (scp_lib, assets, scp_son, voix, sifflantes, episodes/, scp/, demo.py = modèle d'épisode).
+- `modeles/` — Chatterbox découpé en morceaux de 60 Mo + voix de référence. `polices/` — polices des vidéos.
+- `installer_cloud.sh` — installe tout depuis ce dépôt (`bash installer_cloud.sh`), sans le PC.
+
+## Règles
+- Uniquement des outils gratuits. Ne jamais saisir de mot de passe ni résoudre de CAPTCHA.
+- **Un seul écrivain à la fois** : toujours `git pull --rebase` juste avant de modifier `etat/*.csv`,
+  ne changer que les lignes/colonnes concernées, committer et pousser aussitôt (`git -c push.negotiate=true push`).
+  En cas de rejet : pull --rebase et recommencer, jamais `--force` sur `main`.
+- Fichiers > 95 Mo interdits (limite GitHub 100 Mo).
+- Les calculs longs se font au premier plan, dans le même tour.

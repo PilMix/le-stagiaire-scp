@@ -1,0 +1,48 @@
+{
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "f1"
+  ]
+ ],
+ "l1": {
+  "texte": [
+   "Jour 1. La roulette choisit mon esse-cé-pé.",
+   "Jour... 1. La roulette choisit mon esse-cé-pé."
+  ],
+  "attendu": "Jour 1. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ],
+  "seuil": 0.99
+ },
+ "p1": {
+  "texte": [
+   "Ah... presque !",
+   "Ah ! Presque !"
+  ],
+  "attendu": "Ah, presque !",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Jour 1, terminé. Donne ton esse-cé-pé en commentaire !",
+   "Jour... 1, terminé. Donne ton esse-cé-pé en commentaire !"
+  ],
+  "attendu": "Jour 1 terminé. Donne ton SCP en commentaire !",
+  "obligatoires": [
+   "jour",
+   "termine",
+   "donne",
+   "commentaire"
+  ],
+  "seuil": 0.99
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "m1"
+  ],
+  [
+   "m2",
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8",
+   "m9"
+  ],
+  [
+   "m10",
+   "m11"
+  ],
+  [
+   "m12",
+   "q"
+  ],
+  [
+   "m13"
+  ],
+  [
+   "f1"
+  ]
+ ],
+ "l1": {
+  "texte": "Day 1. The roulette picks my SCP.",
+  "attendu": "Day 1. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": "Oh no... almost...",
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": "And it's {SCP} ninety-six. The Shy Guy!",
+  "attendu": "And it's SCP-96. The Shy Guy!",
+  "obligatoires": [
+   "shy",
+   "guy"
+  ]
+ },
+ "l3": {
+  "texte": "Class: Euclid. Pale, very thin, with huge arms.",
+  "attendu": "Class Euclid. Pale, very thin, with huge arms.",
+  "obligatoires": [
+   "class",
+   "euclid",
+   "thin",
+   "arms"
+  ]
+ },
+ "l4": {
+  "texte": "To survive: never see its face. Not even in a photo.",
+  "attendu": "To survive, never see its face. Not even in a photo.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "face",
+   "photo"
+  ]
+ },
+ "l5": {
+  "texte": "Otherwise, it cries... then it hunts you down. Anywhere.",
+  "attendu": "Otherwise, it cries, then it hunts you down. Anywhere.",
+  "obligatoires": [
+   "cries",
+   "hunts",
+   "anywhere"
+  ]
+ },
+ "m1": {
+  "texte": "My mission: check a sensor in its cell.",
+  "attendu": "My mission, check a sensor in its cell.",
+  "obligatoires": [
+   "mission",
+   "sensor",
+   "cell"
+  ]
+ },
+ "m2": {
+  "texte": "The sensor says its cell is empty. Empty!",
+  "attendu": "The sensor says its cell is empty. Empty!",
+  "obligatoires": [
+   "sensor",
+   "cell",
+   "empty"
+  ]
+ },
+ "m3": {
+  "texte": "Probably just a glitch. Nothing serious.",
+  "attendu": "Probably just a glitch. Nothing serious.",
+  "obligatoires": [
+   "probably",
+   "glitch",
+   "serious"
+  ]
+ },
+ "m4": {
+  "texte": "No cameras inside. Just me, and my flashlight.",
+  "attendu": "No cameras inside. Just me and my flashlight.",
+  "obligatoires": [
+   "cameras",
+   "inside",
+   "flashlight"
+  ]
+ },
+ "m5": {
+  "texte": "I keep my eyes on the floor. Always on the floor.",
+  "attendu": "I keep my eyes on the floor. Always on the floor.",
+  "obligatoires": [
+   "eyes",
+   "floor",
+   "always"
+  ]
+ },
+ "m6": {
+  "texte": "And there... in the corner... two huge feet.",
+  "attendu": "And there, in the corner, two huge feet.",
+  "obligatoires": [
+   "corner",
+   "huge",
+   "feet"
+  ]
+ },
+ "m7": {
+  "texte": "It's here. Don't look. Whatever you do, don't look.",
+  "attendu": "It's here. Don't look. Whatever you do, don't look.",
+  "obligatoires": [
+   "here",
+   "look",
+   "whatever"
+  ]
+ },
+ "m8": {
+  "texte": "I swap the sensor. Slowly. Without a sound.",
+  "attendu": "I swap the sensor. Slowly. Without a sound.",
+  "obligatoires": [
+   "swap",
+   "sensor",
+   "slowly",
+   "sound"
+  ]
+ },
+ "m9": {
+  "texte": "The radio screamed! I jumped... and dropped my coffee.",
+  "attendu": "The radio screamed! I jumped and dropped my coffee.",
+  "obligatoires": [
+   "radio",
+   "screamed",
+   "jumped",
+   "coffee"
+  ]
+ },
+ "m10": {
+  "texte": "Wait... the feet aren't in the corner anymore.",
+  "attendu": "Wait, the feet aren't in the corner anymore.",
+  "obligatoires": [
+   "wait",
+   "feet",
+   "corner",
+   "anymore"
+  ]
+ },
+ "m11": {
+  "texte": "On the wall... a shadow is growing behind me.",
+  "attendu": "On the wall, a shadow is growing behind me.",
+  "obligatoires": [
+   "wall",
+   "shadow",
+   "growing",
+   "behind"
+  ]
+ },
+ "m12": {
+  "texte": "And in the spilled coffee... there's its reflection.",
+  "attendu": "And in the spilled coffee, there's its reflection.",
+  "obligatoires": [
+   "spilled",
+   "coffee",
+   "reflection"
+  ]
+ },
+ "q": {
+  "texte": "Does a reflection... count?",
+  "attendu": "Does a reflection count?",
+  "obligatoires": [
+   "reflection",
+   "count"
+  ],
+  "question": true
+ },
+ "m13": {
+  "texte": "Behind me... someone started crying.",
+  "attendu": "Behind me, someone started crying.",
+  "obligatoires": [
+   "behind",
+   "someone",
+   "crying"
+  ]
+ },
+ "f1": {
+  "texte": "Okay... I survived day 1. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+  "attendu": "Okay, I survived day 1. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments",
+   "scp",
+   "okay"
+  ]
+ }
+}

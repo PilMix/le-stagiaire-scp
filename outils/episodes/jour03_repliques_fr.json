@@ -1,0 +1,255 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 3. La roulette choisit mon {SCP}.",
+   "Jour... 3. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 3. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": "Ah non... presque...",
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": "Et c'est le {SCP} neuf cent quatorze. La Raffineuse !",
+  "attendu": "Et c'est le SCP-914. La raffineuse !",
+  "obligatoires": [
+   "914",
+   "raffineuse"
+  ]
+ },
+ "l3": {
+  "texte": "Classe : Sûr. Une énorme machine, pleine d'engrenages.",
+  "attendu": "Classe sûr. Une énorme machine pleine d'engrenages.",
+  "obligatoires": [
+   "classe",
+   "machine",
+   "pleine",
+   "engrenages"
+  ]
+ },
+ "l4": {
+  "texte": "Tu mets un objet à gauche. Il ressort transformé, à droite.",
+  "attendu": "Tu mets un objet à gauche. Il ressort transformé à droite.",
+  "obligatoires": [
+   "objet",
+   "gauche",
+   "transforme",
+   "droite"
+  ]
+ },
+ "l5": {
+  "texte": "Cinq réglages : de brut... jusqu'à très fin.",
+  "attendu": "Cinq réglages, de brut jusqu'à très fin.",
+  "obligatoires": [
+   "reglages",
+   "brut",
+   "tres",
+   "fin"
+  ]
+ },
+ "l6": {
+  "texte": "Pour survivre : jamais d'être vivant dans la machine.",
+  "attendu": "Pour survivre, jamais d'être vivant dans la machine.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "vivant",
+   "machine"
+  ]
+ },
+ "m1": {
+  "texte": "Ma mission : faire les tests de la liste. Rien d'autre.",
+  "attendu": "Ma mission, faire les tests de la liste. Rien d'autre.",
+  "obligatoires": [
+   "mission",
+   "tests",
+   "liste",
+   "autre"
+  ]
+ },
+ "m2": {
+  "texte": "Premier test : un stylo, réglage du milieu. Il ressort... violet.",
+  "attendu": "Premier test, un stylo, réglage du milieu. Il ressort violet.",
+  "obligatoires": [
+   "test",
+   "stylo",
+   "milieu",
+   "violet"
+  ]
+ },
+ "m3": {
+  "texte": "Deuxième test : un gobelet de café, en fin.",
+  "attendu": "Deuxième test, un gobelet de café, en fin.",
+  "obligatoires": [
+   "deuxieme",
+   "gobelet",
+   "cafe"
+  ]
+ },
+ "m4": {
+  "texte": "Résultat : le meilleur café de toute ma vie !",
+  "attendu": "Résultat, le meilleur café de toute ma vie !",
+  "obligatoires": [
+   "resultat",
+   "meilleur",
+   "cafe",
+   "vie"
+  ]
+ },
+ "m5": {
+  "texte": "Et si je mettais mon badge... en très fin ?",
+  "attendu": "Et si je mettais mon badge en très fin ?",
+  "obligatoires": [
+   "badge",
+   "tres",
+   "fin"
+  ],
+  "question": true
+ },
+ "m6": {
+  "texte": "Ce n'est pas sur la liste. Mais personne ne regarde.",
+  "attendu": "Ce n'est pas sur la liste. Mais personne ne regarde.",
+  "obligatoires": [
+   "liste",
+   "personne",
+   "regarde"
+  ]
+ },
+ "m7": {
+  "texte": "La cloche sonne. Le tic-tac s'arrête. Et la porte s'ouvre, lentement.",
+  "attendu": "La cloche sonne. Le tic-tac s'arrête. Et la porte s'ouvre lentement.",
+  "obligatoires": [
+   "cloche",
+   "arrete",
+   "porte",
+   "ouvre",
+   "lentement"
+  ]
+ },
+ "m8": {
+  "texte": "Mon badge était brûlant. Et il disait : niveau cinq.",
+  "attendu": "Mon badge était brûlant. Et il disait niveau 5.",
+  "obligatoires": [
+   "badge",
+   "brulant",
+   "niveau"
+  ]
+ },
+ "m9": {
+  "texte": "Je me suis penché, pour regarder dans la cabine.",
+  "attendu": "Je me suis penché pour regarder dans la cabine.",
+  "obligatoires": [
+   "penche",
+   "regarder",
+   "cabine"
+  ]
+ },
+ "m10": {
+  "texte": "Et j'ai glissé. Sur mon café renversé, évidemment.",
+  "attendu": "Et j'ai glissé sur mon café renversé, évidemment.",
+  "obligatoires": [
+   "glisse",
+   "cafe",
+   "renverse",
+   "evidemment"
+  ]
+ },
+ "m11": {
+  "texte": "La porte de la cabine... s'est refermée.",
+  "attendu": "La porte de la cabine s'est refermée sur moi.",
+  "obligatoires": [
+   "porte",
+   "cabine",
+   "refermee"
+  ]
+ },
+ "m12": {
+  "texte": "Alors, quelqu'un a remonté la clé... et la cloche a sonné.",
+  "attendu": "Alors, quelqu'un a remonté la clé et la cloche a sonné.",
+  "obligatoires": [
+   "quelqu",
+   "remonte",
+   "cle",
+   "cloche",
+   "sonne"
+  ]
+ },
+ "m13": {
+  "texte": "Et j'ai entendu le cadran tourner... jusqu'à très fin.",
+  "attendu": "Et j'ai entendu le cadran tourner jusqu'à très fin.",
+  "obligatoires": [
+   "entendu",
+   "cadran",
+   "tourner",
+   "tres",
+   "fin"
+  ]
+ },
+ "f1": {
+  "texte": "Bon... j'ai survécu au jour 3. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+  "attendu": "Bon, j'ai survécu au jour 3. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "scp",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "l6"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5",
+   "m6"
+  ],
+  [
+   "m7",
+   "m8"
+  ],
+  [
+   "m9",
+   "m10"
+  ],
+  [
+   "m11",
+   "m12"
+  ],
+  [
+   "m13"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

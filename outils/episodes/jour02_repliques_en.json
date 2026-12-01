@@ -1,0 +1,257 @@
+{
+ "l1": {
+  "texte": "Day 2. The roulette picks my SCP.",
+  "attendu": "Day 2. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": "Oh no... almost...",
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": "And it's {SCP} nine-nine-nine. The Tickle Monster!",
+  "attendu": "And it's SCP-999. The Tickle Monster!",
+  "obligatoires": [
+   "tickle",
+   "monster"
+  ]
+ },
+ "l3": {
+  "texte": "Class: Safe. A big orange blob of jelly, super friendly.",
+  "attendu": "Class Safe. A big orange blob of jelly, super friendly.",
+  "obligatoires": [
+   "class",
+   "safe",
+   "orange",
+   "jelly",
+   "friendly"
+  ]
+ },
+ "l4": {
+  "texte": "Its smell? Whatever you love most. For me, it's chocolate.",
+  "attendu": "Its smell? Whatever you love most. For me, it's chocolate.",
+  "obligatoires": [
+   "smell",
+   "whatever",
+   "chocolate"
+  ]
+ },
+ "l5": {
+  "texte": "To survive... well, for him: never give him caffeinated soda.",
+  "attendu": "To survive, well, for him, never give him caffeinated soda.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "caffeinated",
+   "soda"
+  ]
+ },
+ "m1": {
+  "texte": "My mission: feed him, and put him to bed at eight.",
+  "attendu": "My mission, feed him and put him to bed at eight.",
+  "obligatoires": [
+   "mission",
+   "feed",
+   "bed",
+   "eight"
+  ]
+ },
+ "m2": {
+  "texte": "Easy. He's the only nice thing in the whole Foundation.",
+  "attendu": "Easy. He's the only nice thing in the whole Foundation.",
+  "obligatoires": [
+   "easy",
+   "nice",
+   "foundation"
+  ]
+ },
+ "m3": {
+  "texte": "I open the door... and then... he jumps on me!",
+  "attendu": "I open the door, and then he jumps on me!",
+  "obligatoires": [
+   "open",
+   "door",
+   "jumps"
+  ]
+ },
+ "m4": {
+  "texte": "A hug. It was just a hug. My poor heart...",
+  "attendu": "A hug. It was just a hug. My poor heart.",
+  "obligatoires": [
+   "hug",
+   "poor",
+   "heart"
+  ]
+ },
+ "m5": {
+  "texte": "Then he tickled me. For ten whole minutes.",
+  "attendu": "Then he tickled me for 10 whole minutes.",
+  "obligatoires": [
+   "tickled",
+   "whole",
+   "minutes"
+  ]
+ },
+ "m6": {
+  "texte": "I give him his candy. He's thrilled. So am I.",
+  "attendu": "I give him his candy. He's thrilled. So am I.",
+  "obligatoires": [
+   "give",
+   "candy",
+   "thrilled"
+  ]
+ },
+ "m7": {
+  "texte": "I take a break. I sip my coffee.",
+  "attendu": "I take a break. I sip my coffee.",
+  "obligatoires": [
+   "break",
+   "sip",
+   "coffee"
+  ]
+ },
+ "m8": {
+  "texte": "Coffee, not soda. That doesn't count... right?",
+  "attendu": "Coffee, not soda. That doesn't count, right?",
+  "obligatoires": [
+   "coffee",
+   "soda",
+   "count"
+  ],
+  "question": true
+ },
+ "m9": {
+  "texte": "And then... he slurped up my whole cup.",
+  "attendu": "And then he slurped up my whole cup.",
+  "obligatoires": [
+   "slurped",
+   "whole",
+   "cup"
+  ]
+ },
+ "m10": {
+  "texte": "He started shaking. Buzzing. Bouncing everywhere!",
+  "attendu": "He started shaking, buzzing, bouncing everywhere!",
+  "obligatoires": [
+   "shaking",
+   "buzzing",
+   "bouncing",
+   "everywhere"
+  ]
+ },
+ "m11": {
+  "texte": "And he shot out of his cell. At full speed.",
+  "attendu": "And he shot out of his cell at full speed.",
+  "obligatoires": [
+   "shot",
+   "cell",
+   "speed"
+  ]
+ },
+ "m12": {
+  "texte": "I followed his orange slime trail through the halls.",
+  "attendu": "I followed his orange slime trail through the halls.",
+  "obligatoires": [
+   "followed",
+   "orange",
+   "slime",
+   "trail",
+   "halls"
+  ]
+ },
+ "m13": {
+  "texte": "It stopped in front of a huge armored door.",
+  "attendu": "It stopped in front of a huge armored door.",
+  "obligatoires": [
+   "stopped",
+   "huge",
+   "armored",
+   "door"
+  ]
+ },
+ "m14": {
+  "texte": "On the door, it said: six eighty-two.",
+  "attendu": "On the door, it said 682.",
+  "obligatoires": [
+   "door",
+   "said",
+   "682"
+  ]
+ },
+ "m15": {
+  "texte": "And behind it... something started laughing.",
+  "attendu": "And behind it, something started laughing.",
+  "obligatoires": [
+   "behind",
+   "something",
+   "laughing"
+  ]
+ },
+ "f1": {
+  "texte": "Okay... I survived day 2. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+  "attendu": "Okay, I survived day 2. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments",
+   "scp",
+   "okay"
+  ]
+ },
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "m1"
+  ],
+  [
+   "m2",
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8",
+   "m9"
+  ],
+  [
+   "m10",
+   "m11"
+  ],
+  [
+   "m12",
+   "m13"
+  ],
+  [
+   "m14",
+   "m15"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

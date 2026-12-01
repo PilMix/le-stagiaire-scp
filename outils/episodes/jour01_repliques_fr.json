@@ -1,0 +1,242 @@
+{
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "m1"
+  ],
+  [
+   "m2",
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8",
+   "m9"
+  ],
+  [
+   "m10",
+   "m11"
+  ],
+  [
+   "m12",
+   "q"
+  ],
+  [
+   "m13"
+  ],
+  [
+   "f1"
+  ]
+ ],
+ "l1": {
+  "texte": [
+   "Jour 1. La roulette choisit mon {SCP}.",
+   "Jour... 1. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 1. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": "Ah non... presque...",
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": "Et c'est le {SCP} quatre-vingt-seize. Le Timide !",
+  "attendu": "Et c'est le SCP-96. Le timide !",
+  "obligatoires": [
+   "timid"
+  ]
+ },
+ "l3": {
+  "texte": "Classe : Euclide. Pâle, très maigre, avec des bras immenses.",
+  "attendu": "Classe Euclide. Pâle, très maigre, avec des bras immenses.",
+  "obligatoires": [
+   "euclide",
+   "maigre",
+   "bras",
+   "immenses"
+  ]
+ },
+ "l4": {
+  "texte": "Pour survivre : ne jamais voir son visage. Même en photo.",
+  "attendu": "Pour survivre, ne jamais voir son visage. Même en photo.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "visage",
+   "photo"
+  ]
+ },
+ "l5": {
+  "texte": "Sinon, il pleure... puis il te poursuit. Partout.",
+  "attendu": "Sinon, il pleure, puis il te poursuit. Partout.",
+  "obligatoires": [
+   "pleure",
+   "poursuit",
+   "partout"
+  ]
+ },
+ "m1": {
+  "texte": "Ma mission : vérifier un capteur de sa cellule.",
+  "attendu": "Ma mission, vérifier un capteur de sa cellule.",
+  "obligatoires": [
+   "mission",
+   "capteur",
+   "cellule"
+  ]
+ },
+ "m2": {
+  "texte": "Le capteur dit que sa cellule est vide. Vide !",
+  "attendu": "Le capteur dit que sa cellule est vide. Vide !",
+  "obligatoires": [
+   "capteur",
+   "cellule",
+   "vide"
+  ]
+ },
+ "m3": {
+  "texte": "C'est sûrement une panne. Rien de grave.",
+  "attendu": "C'est sûrement une panne. Rien de grave.",
+  "obligatoires": [
+   "surement",
+   "panne",
+   "grave"
+  ]
+ },
+ "m4": {
+  "texte": "Pas de caméra à l'intérieur. Juste moi, et ma lampe.",
+  "attendu": "Pas de caméra à l'intérieur. Juste moi et ma lampe.",
+  "obligatoires": [
+   "camera",
+   "interieur",
+   "lampe"
+  ]
+ },
+ "m5": {
+  "texte": "Je garde les yeux sur le sol. Toujours sur le sol.",
+  "attendu": "Je garde les yeux sur le sol. Toujours sur le sol.",
+  "obligatoires": [
+   "yeux",
+   "sol",
+   "toujours"
+  ]
+ },
+ "m6": {
+  "texte": "Et là... dans le coin... deux pieds immenses.",
+  "attendu": "Et là, dans le coin, deux pieds immenses.",
+  "obligatoires": [
+   "coin",
+   "pieds",
+   "immenses"
+  ]
+ },
+ "m7": {
+  "texte": "Il est là. Ne regarde pas. Surtout, ne regarde pas.",
+  "attendu": "Il est là. Ne regarde pas. Surtout, ne regarde pas.",
+  "obligatoires": [
+   "regarde",
+   "surtout"
+  ]
+ },
+ "m8": {
+  "texte": "Je change le capteur. Doucement. Sans faire de bruit.",
+  "attendu": "Je change le capteur. Doucement. Sans faire de bruit.",
+  "obligatoires": [
+   "capteur",
+   "doucement",
+   "bruit"
+  ]
+ },
+ "m9": {
+  "texte": "La radio a crié ! J'ai sursauté... et mon café est tombé.",
+  "attendu": "La radio a crié ! J'ai sursauté et mon café est tombé.",
+  "obligatoires": [
+   "radio",
+   "sursaute",
+   "cafe",
+   "tombe"
+  ]
+ },
+ "m10": {
+  "texte": "Attends... les pieds ne sont plus dans le coin.",
+  "attendu": "Attends, les pieds ne sont plus dans le coin.",
+  "obligatoires": [
+   "attends",
+   "pieds",
+   "coin"
+  ]
+ },
+ "m11": {
+  "texte": "Sur le mur... une ombre grandit derrière moi.",
+  "attendu": "Sur le mur, une ombre grandit derrière moi.",
+  "obligatoires": [
+   "mur",
+   "ombre",
+   "grandit",
+   "derriere"
+  ]
+ },
+ "m12": {
+  "texte": "Et dans le café renversé... il y a son reflet.",
+  "attendu": "Et dans le café renversé, il y a son reflet.",
+  "obligatoires": [
+   "cafe",
+   "renverse",
+   "reflet"
+  ]
+ },
+ "q": {
+  "texte": "Est-ce qu'un reflet... ça compte ?",
+  "attendu": "Est-ce qu'un reflet, ça compte ?",
+  "obligatoires": [
+   "reflet",
+   "compte"
+  ],
+  "question": true
+ },
+ "m13": {
+  "texte": "Derrière moi... quelqu'un a commencé à pleurer.",
+  "attendu": "Derrière moi, quelqu'un a commencé à pleurer.",
+  "obligatoires": [
+   "derriere",
+   "commence",
+   "pleurer"
+  ]
+ },
+ "f1": {
+  "texte": "Bon... j'ai survécu au jour 1. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+  "attendu": "Bon, j'ai survécu au jour 1. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "scp",
+   "demain",
+   "commentaire"
+  ]
+ }
+}

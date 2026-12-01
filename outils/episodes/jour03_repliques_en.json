@@ -1,0 +1,254 @@
+{
+ "l1": {
+  "texte": "Day 3. The roulette picks my SCP.",
+  "attendu": "Day 3. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": "Oh no... almost...",
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": "And it's {SCP} nine-fourteen. The Clockworks!",
+  "attendu": "And it's SCP-914. The Clockworks!",
+  "obligatoires": [
+   "914",
+   "clockworks"
+  ]
+ },
+ "l3": {
+  "texte": "Class: Safe. A huge machine, full of gears.",
+  "attendu": "Class Safe. A huge machine, full of gears.",
+  "obligatoires": [
+   "class",
+   "safe",
+   "machine",
+   "gears"
+  ]
+ },
+ "l4": {
+  "texte": "Put an object on the left. It comes out changed, on the right.",
+  "attendu": "Put an object on the left. It comes out changed on the right.",
+  "obligatoires": [
+   "object",
+   "left",
+   "changed",
+   "right"
+  ]
+ },
+ "l5": {
+  "texte": "Five settings: from rough... to very fine.",
+  "attendu": "Five settings, from rough to very fine.",
+  "obligatoires": [
+   "settings",
+   "rough",
+   "very",
+   "fine"
+  ]
+ },
+ "l6": {
+  "texte": "To survive: never put a living thing inside.",
+  "attendu": "To survive, never put a living thing inside.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "living",
+   "inside"
+  ]
+ },
+ "m1": {
+  "texte": "My mission: run the tests on the list. Nothing else.",
+  "attendu": "My mission, run the tests on the list. Nothing else.",
+  "obligatoires": [
+   "mission",
+   "tests",
+   "list",
+   "nothing"
+  ]
+ },
+ "m2": {
+  "texte": "Test one: a pen, on the middle setting. It comes out... purple.",
+  "attendu": "Test 1, a pen on the middle setting. It comes out purple.",
+  "obligatoires": [
+   "test",
+   "pen",
+   "middle",
+   "purple"
+  ]
+ },
+ "m3": {
+  "texte": "Test two: a cup of coffee, on fine.",
+  "attendu": "Test 2, a cup of coffee on fine.",
+  "obligatoires": [
+   "test",
+   "cup",
+   "coffee",
+   "fine"
+  ]
+ },
+ "m4": {
+  "texte": "Result: the best coffee of my entire life!",
+  "attendu": "Result, the best coffee of my entire life!",
+  "obligatoires": [
+   "result",
+   "best",
+   "coffee",
+   "life"
+  ]
+ },
+ "m5": {
+  "texte": "What if I put my badge in... on very fine?",
+  "attendu": "What if I put my badge in on very fine?",
+  "obligatoires": [
+   "badge",
+   "very",
+   "fine"
+  ],
+  "question": true
+ },
+ "m6": {
+  "texte": "It's not on the list. But nobody's watching.",
+  "attendu": "It's not on the list. But nobody's watching.",
+  "obligatoires": [
+   "list",
+   "nobody",
+   "watching"
+  ]
+ },
+ "m7": {
+  "texte": "The bell rings. The ticking stops. And the door slowly opens.",
+  "attendu": "The bell rings. The ticking stops. And the door slowly opens.",
+  "obligatoires": [
+   "bell",
+   "ticking",
+   "stops",
+   "door",
+   "opens"
+  ]
+ },
+ "m8": {
+  "texte": "My badge was burning hot. And it said: level five.",
+  "attendu": "My badge was burning hot. And it said level 5.",
+  "obligatoires": [
+   "badge",
+   "burning",
+   "level"
+  ]
+ },
+ "m9": {
+  "texte": "I leaned in, to look inside the booth.",
+  "attendu": "I leaned in to look inside the booth.",
+  "obligatoires": [
+   "leaned",
+   "look",
+   "booth"
+  ]
+ },
+ "m10": {
+  "texte": "And I slipped. On my spilled coffee, of course.",
+  "attendu": "And I slipped on my spilled coffee, of course.",
+  "obligatoires": [
+   "slipped",
+   "spilled",
+   "coffee",
+   "course"
+  ]
+ },
+ "m11": {
+  "texte": "The booth door... slammed shut behind me.",
+  "attendu": "The booth door slammed shut behind me.",
+  "obligatoires": [
+   "booth",
+   "door",
+   "slammed",
+   "behind"
+  ]
+ },
+ "m12": {
+  "texte": "Then someone wound the key... and the bell rang.",
+  "attendu": "Then someone wound the key and the bell rang.",
+  "obligatoires": [
+   "someone",
+   "key",
+   "bell",
+   "rang"
+  ]
+ },
+ "m13": {
+  "texte": "And I heard the dial turn... all the way to very fine.",
+  "attendu": "And I heard the dial turn all the way to very fine.",
+  "obligatoires": [
+   "heard",
+   "dial",
+   "turn",
+   "very",
+   "fine"
+  ]
+ },
+ "f1": {
+  "texte": "Okay... I survived day 3. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+  "attendu": "Okay, I survived day 3. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments",
+   "scp",
+   "okay"
+  ]
+ },
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "l6"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5",
+   "m6"
+  ],
+  [
+   "m7",
+   "m8"
+  ],
+  [
+   "m9",
+   "m10"
+  ],
+  [
+   "m11",
+   "m12"
+  ],
+  [
+   "m13"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

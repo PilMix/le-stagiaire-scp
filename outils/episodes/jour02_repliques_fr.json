@@ -1,0 +1,252 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 2. La roulette choisit mon {SCP}.",
+   "Jour... 2. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 2. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": "Ah non... presque...",
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": "Et c'est le {SCP} neuf cent quatre-vingt-dix-neuf. Le Chatouilleur !",
+  "attendu": "Et c'est le SCP-999. Le chatouilleur !",
+  "obligatoires": [
+   "chatouilleur"
+  ]
+ },
+ "l3": {
+  "texte": "Classe : Sûr. Une grosse gelée orange... toute gentille.",
+  "attendu": "Classe sûr. Une grosse gelée orange, toute gentille.",
+  "obligatoires": [
+   "classe",
+   "gelee",
+   "orange",
+   "gentille"
+  ]
+ },
+ "l4": {
+  "texte": "Son odeur ? Ce que tu préfères. Moi, c'est le chocolat.",
+  "attendu": "Son odeur ? Ce que tu préfères. Moi, c'est le chocolat.",
+  "obligatoires": [
+   "odeur",
+   "preferes",
+   "chocolat"
+  ]
+ },
+ "l5": {
+  "texte": "Pour survivre... enfin, pour lui : jamais de soda à la caféine.",
+  "attendu": "Pour survivre, enfin pour lui, jamais de soda à la caféine.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "soda",
+   "cafeine"
+  ]
+ },
+ "m1": {
+  "texte": "Ma mission : le nourrir, et le coucher à vingt heures.",
+  "attendu": "Ma mission, le nourrir et le coucher à 20 heures.",
+  "obligatoires": [
+   "mission",
+   "nourrir",
+   "coucher"
+  ]
+ },
+ "m2": {
+  "texte": "Facile. C'est le seul gentil de toute la Fondation.",
+  "attendu": "Facile. C'est le seul gentil de toute la fondation.",
+  "obligatoires": [
+   "facile",
+   "gentil",
+   "fondation"
+  ]
+ },
+ "m3": {
+  "texte": "J'ouvre la porte... et là... il me saute dessus !",
+  "attendu": "J'ouvre la porte, et là, il me saute dessus !",
+  "obligatoires": [
+   "porte",
+   "saute",
+   "dessus"
+  ]
+ },
+ "m4": {
+  "texte": "Un câlin. C'était juste un câlin. Mon pauvre cœur...",
+  "attendu": "Un câlin. C'était juste un câlin. Mon pauvre cœur.",
+  "obligatoires": [
+   "calin",
+   "pauvre",
+   "coeur"
+  ]
+ },
+ "m5": {
+  "texte": "Ensuite, il m'a chatouillé. Pendant dix minutes.",
+  "attendu": "Ensuite, il m'a chatouillé pendant 10 minutes.",
+  "obligatoires": [
+   "ensuite",
+   "chatouille",
+   "minutes"
+  ]
+ },
+ "m6": {
+  "texte": "Je lui donne ses bonbons. Il est ravi. Moi aussi.",
+  "attendu": "Je lui donne ses bonbons. Il est ravi. Moi aussi.",
+  "obligatoires": [
+   "bonbons",
+   "ravi",
+   "aussi"
+  ]
+ },
+ "m7": {
+  "texte": "Je fais une pause. Je prends une gorgée de café.",
+  "attendu": "Je fais une pause. Je prends une gorgée de café.",
+  "obligatoires": [
+   "pause",
+   "gorgee",
+   "cafe"
+  ]
+ },
+ "m8": {
+  "texte": "Du café, pas du soda. Ça ne compte pas... hein ?",
+  "attendu": "Du café, pas du soda. Ça ne compte pas, hein ?",
+  "obligatoires": [
+   "cafe",
+   "soda",
+   "compte"
+  ],
+  "question": true
+ },
+ "m9": {
+  "texte": "Et là... il a aspiré tout mon gobelet.",
+  "attendu": "Et là, il a aspiré tout mon gobelet.",
+  "obligatoires": [
+   "aspire",
+   "gobelet"
+  ]
+ },
+ "m10": {
+  "texte": "Il s'est mis à trembler. À vibrer. À rebondir partout !",
+  "attendu": "Il s'est mis à trembler, à vibrer, à rebondir partout !",
+  "obligatoires": [
+   "trembler",
+   "vibrer",
+   "rebondir",
+   "partout"
+  ]
+ },
+ "m11": {
+  "texte": "Et il est sorti de sa cellule. À toute vitesse.",
+  "attendu": "Et il est sorti de sa cellule. À toute vitesse.",
+  "obligatoires": [
+   "sorti",
+   "cellule",
+   "vitesse"
+  ]
+ },
+ "m12": {
+  "texte": "J'ai suivi sa trace de gelée orange, dans les couloirs.",
+  "attendu": "J'ai suivi sa trace de gelée orange dans les couloirs.",
+  "obligatoires": [
+   "trace",
+   "gelee",
+   "couloirs"
+  ]
+ },
+ "m13": {
+  "texte": "Elle s'arrêtait devant une énorme porte blindée.",
+  "attendu": "Elle s'arrêtait devant une énorme porte blindée.",
+  "obligatoires": [
+   "arretait",
+   "porte",
+   "blindee"
+  ]
+ },
+ "m14": {
+  "texte": "Sur la porte, il y avait écrit : six cent quatre-vingt-deux.",
+  "attendu": "Sur la porte, il y avait écrit 682.",
+  "obligatoires": [
+   "porte",
+   "ecrit",
+   "682"
+  ]
+ },
+ "m15": {
+  "texte": "Et derrière... quelque chose s'est mis à rire.",
+  "attendu": "Et derrière, quelque chose s'est mis à rire.",
+  "obligatoires": [
+   "derriere",
+   "quelque",
+   "rire"
+  ]
+ },
+ "f1": {
+  "texte": "Bon... j'ai survécu au jour 2. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+  "attendu": "Bon, j'ai survécu au jour 2. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "scp",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1",
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5",
+   "m1"
+  ],
+  [
+   "m2",
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8",
+   "m9"
+  ],
+  [
+   "m10",
+   "m11"
+  ],
+  [
+   "m12",
+   "m13"
+  ],
+  [
+   "m14",
+   "m15"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
