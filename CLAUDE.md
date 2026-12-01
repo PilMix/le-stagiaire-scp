@@ -6,8 +6,10 @@ publication) est dans la skill **stagiaire-scp-charte** : la lire avant toute ac
 ## Contenu
 - `etat/suivi.csv` — `jour;scp;langue;fichier;tiktok;instagram;youtube;duree` (une ligne par langue).
 - `etat/demandes.csv` — `date;plateforme;scp;nb;exemple` (SCP demandés en commentaire, 6 plateformes).
-- `videos/` — épisodes **produits mais pas encore programmés partout** : `jourNN-scpXXX-fr.mp4/.txt`, `-en.mp4/.txt`.
-  MP4 compressés < 24 Mo (limite des transferts vers le PC). Supprimés du dépôt une fois programmés sur les 3 plateformes.
+- Branche **`videos`** (pas `main`) — épisodes produits mais pas encore programmés partout : `jourNN-scpXXX-fr.mp4/.txt`,
+  `-en.mp4/.txt`, MP4 < 24 Mo (`outils/compresser.sh`). Gérée **uniquement** par `outils/videos_depot.sh`
+  (`liste`, `recuperer DOSSIER`, `envoyer FICHIERS`, `retirer NOMS`) : un seul commit réécrit, le dépôt ne grossit pas.
+  Retirer une vidéo dès qu'elle est programmée sur les 3 plateformes. Ne jamais mettre de MP4 sur `main`.
 - `outils/` — scripts (scp_lib, assets, scp_son, voix, sifflantes, episodes/, scp/, demo.py = modèle d'épisode).
 - `modeles/` — Chatterbox découpé en morceaux de 60 Mo + voix de référence. `polices/` — polices des vidéos.
 - `installer_cloud.sh` — installe tout depuis ce dépôt (`bash installer_cloud.sh`), sans le PC.
