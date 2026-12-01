@@ -49,7 +49,9 @@ class Chatterbox:
         import torch
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
         torch.set_num_threads(os.cpu_count() or 2)
-        self.m = ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", "cpu")
+        t3 = os.environ.get("SCP_T3")          # "v3" = Chatterbox Multilingual V3 (a valider a l'ecoute avant d'en faire le defaut)
+        self.m = (ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", "cpu", t3_model=t3) if t3
+                  else ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", "cpu"))
         self.m.prepare_conditionals(REF, exaggeration=exaggeration)
         self.sr, self.ex, self.cfg = self.m.sr, exaggeration, cfg
     def dire(self, texte):
@@ -58,7 +60,23 @@ class Chatterbox:
             w = self.m.generate(texte, language_id=LANGUE, exaggeration=self.ex, cfg_weight=self.cfg, temperature=0.8)
         return w.squeeze().cpu().numpy()
 
-moteur = Pocket() if MOTEUR == "pocket" else Chatterbox()
+class Turbo:
+    """Chatterbox-Turbo (anglais seulement, MIT, 350M) : plus rapide sur CPU et balises [sigh] [laugh] [gasp]...
+    dans le texte. Poids dans MODELES/chatterbox-turbo. Pas de reglage d'emotion (exaggeration ignore)."""
+    def __init__(self):
+        import torch
+        from chatterbox.tts_turbo import ChatterboxTurboTTS
+        torch.set_num_threads(os.cpu_count() or 2)
+        self.m = ChatterboxTurboTTS.from_local(f"{MODELES}/chatterbox-turbo", "cpu")
+        self.m.prepare_conditionals(REF)
+        self.sr = self.m.sr
+    def dire(self, texte):
+        import torch
+        with torch.inference_mode():
+            w = self.m.generate(texte, temperature=0.8)
+        return w.squeeze().cpu().numpy()
+
+moteur = Pocket() if MOTEUR == "pocket" else Turbo() if MOTEUR == "turbo" else Chatterbox()
 SR = moteur.sr
 
 # ------------------------------------------------------------------ outils
