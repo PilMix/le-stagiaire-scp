@@ -5,7 +5,7 @@ Usage dans un script d'episode :
 Puis : bash compresser.sh video.mp4 sortie.mp4 mini-fr.png   (la miniature devient la 1re image de la video,
 ce qui en fait la couverture par defaut ; a la publication, choisir la toute premiere image comme couverture)."""
 import cairo, numpy as np
-from scp_lib import W, H, text, rrect, hazard, image, LANGUE, BLANC, YEL, RED
+from scp_lib import W, H, text, rrect, hazard, image, L, BLANC, YEL, RED
 from PIL import Image
 
 def miniature(dessin, t_image, jour, scp, surnom, chemin, accroche=None, y_accroche=520):
@@ -20,7 +20,7 @@ def miniature(dessin, t_image, jour, scp, surnom, chemin, accroche=None, y_accro
         hazard(c, 0, 0, W, 34); hazard(c, 0, H - 34, W, 34)
         c.save(); c.translate(540, 300); c.rotate(-0.04)
         c.set_source_rgba(*RED); rrect(c, -300, -95, 600, 150, 18); c.fill()
-        text(c, ("JOUR " if LANGUE == "fr" else "DAY ") + str(jour), 0, 30, 120, BLANC, fnt='Anton')
+        text(c, L("JOUR ", "DAY ", "DÍA ") + str(jour), 0, 30, 120, BLANC, fnt='Anton')
         c.restore()
         if accroche:
             text(c, accroche.upper(), 540, y_accroche, 66 if len(accroche) <= 20 else 52, BLANC, fnt='Archivo Black', stroke=10)

@@ -15,12 +15,14 @@ import numpy as np, soundfile as sf, pyworld as pw, sherpa_onnx
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 MODELES = os.environ.get("SCP_MODELES", "/home/claude/modeles")   # rempli par installer.sh
-LANGUE = os.environ.get("SCP_LANGUE", "fr")       # fr (Le Stagiaire SCP) ou en (The SCP Intern)
+LANGUE = os.environ.get("SCP_LANGUE", "fr")       # fr (Le Stagiaire SCP), en (The SCP Intern), es (El Becario SCP)
 MOTEUR = os.environ.get("SCP_MOTEUR", "chatterbox")   # chatterbox (valide le 01/12/2026) ou pocket (secours, plus rapide)
 # voix validees : fr = CML-TTS 1770 (CC BY 4.0) ; en = voice-donations 30c5 (kyutai/tts-voices, CC0)
-REF = os.environ.get("SCP_REF", f"{MODELES}/refs/voix_stagiaire.wav" if LANGUE == "fr" else f"{MODELES}/refs/voix_intern.wav")
+REF = os.environ.get("SCP_REF", f"{MODELES}/refs/" + {"fr": "voix_stagiaire.wav", "en": "voix_intern.wav", "es": "voix_becario.wav"}[LANGUE])
 ASR = f"{MODELES}/whisper-small/"
-SCP_ECRITURES = (["SCP", "Esse-cé-pé", "SCP"] if MOTEUR == "pocket" else ["ès-cé-pé", "Ès-cé-pé", "ès-cé-pé"]) if LANGUE == "fr" else (["SCP"] if MOTEUR == "pocket" else ["S.C.P.", "SCP", "S.C.P."])  # FR : « ès-cé-pé » (« esse » donnait « S-SCP »)
+SCP_ECRITURES = {"fr": ["SCP", "Esse-cé-pé", "SCP"] if MOTEUR == "pocket" else ["ès-cé-pé", "Ès-cé-pé", "ès-cé-pé"],
+                 "en": ["SCP"] if MOTEUR == "pocket" else ["S.C.P.", "SCP", "S.C.P."],
+                 "es": ["ese-ce-pe", "Ese ce pe", "S.C.P."]}[LANGUE]  # ES : lettres epelees a l'espagnole (a valider a l'ecoute)  # FR : « ès-cé-pé » (« esse » donnait « S-SCP »)
 SEUIL = float(os.environ.get("SCP_SEUIL", "0.88"))          # fidelite minimale d'une replique (0-1)
 MAX_PRISES = 6        # prises par bloc
 PRISES_MIN = int(os.environ.get("SCP_PRISES_MIN", "1"))   # on s arrete des qu une prise atteint le seuil (1 = plus rapide)
@@ -44,8 +46,8 @@ class Pocket:
 class Chatterbox:
     """Chatterbox Multilingual (Resemble AI, MIT). Poids dans MODELES/chatterbox. exaggeration = intensite emotionnelle."""
     # reglages valides le 01/12/2026 : fr emotion 0.75 / cfg 0.3 (plus expressif) ; en emotion 0.5 / cfg 0.5
-    def __init__(self, exaggeration=float(os.environ.get("SCP_EMOTION", "0.75" if LANGUE == "fr" else "0.5")),
-                 cfg=float(os.environ.get("SCP_CFG", "0.3" if LANGUE == "fr" else "0.5"))):
+    def __init__(self, exaggeration=float(os.environ.get("SCP_EMOTION", {"fr": "0.75", "en": "0.5", "es": "0.6"}[LANGUE])),
+                 cfg=float(os.environ.get("SCP_CFG", {"fr": "0.3", "en": "0.5", "es": "0.4"}[LANGUE]))):
         import torch
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
         torch.set_num_threads(os.cpu_count() or 2)
@@ -186,7 +188,7 @@ def bloc(cles, specs):
         for k in cles:
             v = specs[k]["texte"]; v = v if isinstance(v, list) else [v]
             textes.append(v[p % len(v)].replace("{SCP}", SCP_ECRITURES[p % len(SCP_ECRITURES)]))
-        amorce = "Bon. " if LANGUE == "fr" else "Okay. "
+        amorce = {"fr": "Bon. ", "en": "Okay. ", "es": "Bueno. "}[LANGUE]
         a = couper_amorce(trim(moteur.dire(amorce + " ".join(textes))))
         decoupe = decouper(a, [specs[k] for k in cles])
         if decoupe is None:

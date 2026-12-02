@@ -28,7 +28,7 @@ class RoulettePresque(Roulette):
             return N - 1 + hes + bascule
         return N
     def cellule(self, i):
-        if i == self.N - 1: return ("PAUSE CAFÉ" if LANGUE == "fr" else "COFFEE BREAK", 'SUR', -2)
+        if i == self.N - 1: return (L("PAUSE CAFÉ", "COFFEE BREAK", "PAUSA CAFÉ"), 'SUR', -2)
         return super().cellule(i)
     def dessiner(self, c, t, titre=True, revelation=True):
         Roulette.dessiner(self, c, t, titre, revelation)
@@ -36,7 +36,7 @@ class RoulettePresque(Roulette):
         if P + 0.25 <= t < A + 0.1:                 # bandeau « PRESQUE ! »
             u = seg(t, P + 0.25, P + 0.45); sc = 1.6 - 0.6*eback(u)
             c.save(); c.translate(540, 1000); c.rotate(-0.06); c.scale(sc, sc)
-            text(c, "PRESQUE…" if LANGUE == "fr" else "ALMOST…", 0, 0, 120, GRN, stroke=14)
+            text(c, L("PRESQUE…", "ALMOST…", "CASI…"), 0, 0, 120, GRN, stroke=14)
             c.restore()
 
 def cellule_cafe(c, cx, fy, lit=1.0):
@@ -393,16 +393,16 @@ def ecran_breche(c, t, t0, scp="SCP-096"):
     hazard(c, 0, 380, 1080, 80); hazard(c, 0, 1460, 1080, 80)
     sc = 1.5 - 0.5*eback(u)
     c.save(); c.translate(540, 820); c.scale(sc, sc)
-    text(c, "BRÈCHE DE" if LANGUE == "fr" else "CONTAINMENT", 0, 0, 150, BLANC, stroke=14)
-    text(c, "CONFINEMENT" if LANGUE == "fr" else "BREACH", 0, 170, 150, BLANC, stroke=14)
+    text(c, L("BRÈCHE DE", "CONTAINMENT", "BRECHA DE"), 0, 0, 150, BLANC, stroke=14)
+    text(c, L("CONFINEMENT", "BREACH", "CONTENCIÓN"), 0, 170, 150, BLANC, stroke=14)
     c.restore()
     if int(t*3) % 2 == 0:
         text(c, scp, 540, 1240, 120, YEL, fnt='Anton', stroke=12)
-    text(c, "ÉVACUATION IMMÉDIATE" if LANGUE == "fr" else "EVACUATE IMMEDIATELY", 540, 1360, 52, BLANC, fnt='Archivo Black', stroke=8)
+    text(c, L("ÉVACUATION IMMÉDIATE", "EVACUATE IMMEDIATELY", "EVACUACIÓN INMEDIATA"), 540, 1360, 52, BLANC, fnt='Archivo Black', stroke=8)
 
 def jauge_survie(c, t, valeur, x=860, y=560, titre=None):
     """Jauge verticale « CHANCE DE SURVIE » (valeur 0-100) ; couleur verte -> rouge, chiffre qui clignote sous 20 %."""
-    titre = titre or ("CHANCE DE SURVIE" if LANGUE == "fr" else "SURVIVAL CHANCE")
+    titre = titre or L("CHANCE DE SURVIE", "SURVIVAL CHANCE", "PROBABILIDAD DE SOBREVIVIR")
     v = clamp(valeur/100.0)
     c.save(); c.translate(x, y)
     c.set_source_rgba(0, 0, 0, 0.65); rrect(c, -110, -60, 220, 760, 18); c.fill()
@@ -419,7 +419,7 @@ def jauge_survie(c, t, valeur, x=860, y=560, titre=None):
 
 def carnet(c, t, t0, lignes, titre=None, barrees=(), dessins=True):
     """Page du carnet du stagiaire (papier ligne, ecriture manuscrite qui s'ecrit, lignes barrees, petit croquis)."""
-    titre = titre or ("Carnet de stage — Jour 1" if LANGUE == "fr" else "Intern notebook — Day 1")
+    titre = titre or L("Carnet de stage — Jour 1", "Intern notebook — Day 1", "Cuaderno del becario — Día 1")
     u = eout(seg(t, t0, t0 + 0.4))
     c.save(); c.translate(540, 980 + (1 - u)*900); c.rotate(0.025)
     def page(c, sh, a): rrect(c, -430, -620, 860, 1240, 10); fillc(c, sh, hexc('fbf7e8'), a); c.fill()
@@ -562,4 +562,4 @@ def avec_accroche(dessin_ep, t_source, duree_ep, texte, d0=1.5, fondu=0.35):
                 c.set_source_surface(surf, 0, 0); c.paint_with_alpha(a)
     return dessin, total
 
-TEXTES_ACCROCHE = {"fr": "IL N'AURAIT JAMAIS DÛ\nREGARDER…", "en": "HE SHOULD NEVER\nHAVE LOOKED…"}   # exemple SCP-096
+TEXTES_ACCROCHE = {"fr": "IL N'AURAIT JAMAIS DÛ\nREGARDER…", "en": "HE SHOULD NEVER\nHAVE LOOKED…", "es": "NUNCA DEBIÓ\nMIRAR…"}   # exemple SCP-096

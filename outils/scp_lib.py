@@ -10,7 +10,8 @@ import numpy as np, cairo
 W, H, FPS = 1080, 1920, 30
 
 # ---------------------------------------------------------------- langue des textes a l'ecran
-LANGUE = 'fr'
+import os as _os_l
+LANGUE = _os_l.environ.get('SCP_LANGUE', 'fr')   # fr / en / es
 TEXTES = {
     'fr': dict(roulette1="ROULETTE", roulette2="DE LA FONDATION", quel="JOUR {n} · QUEL SCP ?", classe="CLASSE : ",
                fondation="FONDATION SCP", confidentiel="CONFIDENTIEL", objet="OBJET N° :", surnom="SURNOM :",
@@ -22,11 +23,19 @@ TEXTES = {
                classe2="CLASS:", censure="[REDACTED]", regle="HOW TO SURVIVE:", badge1="INTERN", badge2="LVL 0",
                hud="SITE-19 · DAY {n} · {h}", suivre="TO BE CONTINUED…", suite="WHICH SCP NEXT?", vote="Vote in the comments",
                SUR="SAFE", EUCLIDE="EUCLID", KETER="KETER", THAUMIEL="THAUMIEL"),
+    'es': dict(roulette1="RULETA", roulette2="DE LA FUNDACIÓN", quel="DÍA {n} · ¿QUÉ SCP?", classe="CLASE: ",
+               fondation="FUNDACIÓN SCP", confidentiel="CONFIDENCIAL", objet="OBJETO N.º:", surnom="APODO:",
+               classe2="CLASE:", censure="[CENSURADO]", regle="CÓMO SOBREVIVIR:", badge1="BECARIO", badge2="NIV. 0",
+               hud="SITIO-19 · DÍA {n} · {h}", suivre="CONTINUARÁ…", suite="¿QUÉ SCP SIGUE?", vote="Vota en los comentarios",
+               SUR="SEGURO", EUCLIDE="EUCLID", KETER="KETER", THAUMIEL="THAUMIEL"),
 }
 def choisir_langue(l):
-    """'fr' ou 'en' : a appeler au debut du script d'episode, avant de dessiner."""
+    """'fr', 'en' ou 'es' : a appeler au debut du script d'episode, avant de dessiner."""
     global LANGUE; LANGUE = l
 def T(cle, **kw): return TEXTES[LANGUE][cle].format(**kw)
+def L(fr, en, es=None):
+    """Texte selon la langue courante (lue a chaque appel : marche apres choisir_langue)."""
+    return {'fr': fr, 'en': en, 'es': es if es is not None else en}[LANGUE]
 
 # ---------------------------------------------------------------- palette
 def hexc(h, a=1.0):
