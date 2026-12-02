@@ -1,0 +1,161 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 4. La roulette choisit mon {SCP}.",
+   "Jour... 4. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 4. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Ah non... presque...",
+   "Ah... non... Presque..."
+  ],
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} quarante-neuf. Le Docteur Peste !",
+   "Et c'est... le {SCP} quarante-neuf. Le Docteur Peste !"
+  ],
+  "attendu": "Et c'est le SCP-49. Le docteur peste !",
+  "obligatoires": [
+   "pest"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Euclide. Il est très poli... et il veut guérir tout le monde.",
+   "Classe : Euclide. Il est très, très poli... et il veut guérir tout le monde."
+  ],
+  "attendu": "Classe Euclide. Il est très poli et il veut guérir tout le monde.",
+  "obligatoires": [
+   "classe",
+   "poli",
+   "guerir",
+   "monde"
+  ]
+ },
+ "l4": {
+  "texte": "Pour survivre : ne jamais le laisser te toucher.",
+  "attendu": "Pour survivre, ne jamais le laisser te toucher.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "toucher"
+  ]
+ },
+ "l5": {
+  "texte": "Un seul contact avec sa main... et ton cœur s'arrête.",
+  "attendu": "Un seul contact avec sa main et ton cœur s'arrête.",
+  "obligatoires": [
+   "contact",
+   "main",
+   "arrete"
+  ]
+ },
+ "m1": {
+  "texte": "Ma mission : lui apporter de la lavande. Ça le calme.",
+  "attendu": "Ma mission, lui apporter de la lavande. Ça le calme.",
+  "obligatoires": [
+   "mission",
+   "apporter",
+   "lavande",
+   "calme"
+  ]
+ },
+ "m2": {
+  "texte": "Dans l'ascenseur, évidemment, j'ai renversé mon café... sur la lavande.",
+  "attendu": "Dans l'ascenseur, évidemment, j'ai renversé mon café sur la lavande.",
+  "obligatoires": [
+   "ascenseur",
+   "renverse",
+   "cafe",
+   "lavande"
+  ]
+ },
+ "m3": {
+  "texte": "Il a senti le bouquet. Puis il m'a fixé... longtemps.",
+  "attendu": "Il a senti le bouquet. Puis il m'a fixé longtemps.",
+  "obligatoires": [
+   "senti",
+   "bouquet",
+   "fixe",
+   "longtemps"
+  ]
+ },
+ "m4": {
+  "texte": "Et il a levé la main... vers mon visage.",
+  "attendu": "Et il a levé la main vers mon visage.",
+  "obligatoires": [
+   "leve",
+   "main",
+   "visage"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "Et là... la lumière s'est coupée.",
+   "Et là, la lumière... s'est coupée."
+  ],
+  "attendu": "Et là, la lumière s'est coupée.",
+  "obligatoires": [
+   "lumiere",
+   "coupee"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 4. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 4... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 4. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "scp",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

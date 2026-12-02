@@ -8,9 +8,9 @@ import cairo, numpy as np
 from scp_lib import W, H, text, rrect, hazard, image, LANGUE, BLANC, YEL, RED
 from PIL import Image
 
-def miniature(dessin, t_image, jour, scp, surnom, chemin, accroche=None):
+def miniature(dessin, t_image, jour, scp, surnom, chemin, accroche=None, y_accroche=520):
     """dessin(c, t) = fonction de dessin de l'episode ; t_image = instant le plus tendu (sans sous-titre).
-    accroche = 1 ligne courte optionnelle en haut (ex. « NE LE REGARDE PAS »)."""
+    accroche = 1 ligne courte optionnelle en haut (ex. « NE LE REGARDE PAS ») ; y_accroche si elle cache le SCP."""
     def d(c, t):
         dessin(c, t)
         g = cairo.LinearGradient(0, 0, 0, H)                      # assombrir haut et bas pour le texte
@@ -23,7 +23,7 @@ def miniature(dessin, t_image, jour, scp, surnom, chemin, accroche=None):
         text(c, ("JOUR " if LANGUE == "fr" else "DAY ") + str(jour), 0, 30, 120, BLANC, fnt='Anton')
         c.restore()
         if accroche:
-            text(c, accroche.upper(), 540, 520, 66 if len(accroche) <= 20 else 52, BLANC, fnt='Archivo Black', stroke=10)
+            text(c, accroche.upper(), 540, y_accroche, 66 if len(accroche) <= 20 else 52, BLANC, fnt='Archivo Black', stroke=10)
         text(c, scp, 540, 1560, 230 if len(scp) <= 7 else 190, YEL, fnt='Anton', stroke=16)
         text(c, surnom.upper(), 540, 1720, 84 if len(surnom) <= 16 else 64, BLANC, fnt='Archivo Black', stroke=10)
     a = image(d, t_image)

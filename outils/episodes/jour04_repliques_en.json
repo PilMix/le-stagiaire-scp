@@ -1,0 +1,156 @@
+{
+ "l1": {
+  "texte": [
+   "Day 4. The roulette picks my {SCP}.",
+   "Day... 4. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 4. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Oh no... almost...",
+   "Oh... no... Almost..."
+  ],
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} forty-nine. The Plague Doctor!",
+   "And it's... {SCP} forty-nine. The Plague Doctor!"
+  ],
+  "attendu": "And it's SCP-49. The Plague Doctor!",
+  "obligatoires": [
+   "plague",
+   "doctor"
+  ]
+ },
+ "l3": {
+  "texte": "Class: Euclid. Very polite... and it wants to cure everyone.",
+  "attendu": "Class Euclid. Very polite, and it wants to cure everyone.",
+  "obligatoires": [
+   "class",
+   "polite",
+   "cure",
+   "everyone"
+  ]
+ },
+ "l4": {
+  "texte": "To survive: never let it touch you.",
+  "attendu": "To survive, never let it touch you.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "touch"
+  ]
+ },
+ "l5": {
+  "texte": "One touch of its hand... and your heart stops.",
+  "attendu": "One touch of its hand and your heart stops.",
+  "obligatoires": [
+   "touch",
+   "hand",
+   "heart",
+   "stops"
+  ]
+ },
+ "m1": {
+  "texte": "My mission: bring it some lavender. It calms it down.",
+  "attendu": "My mission, bring it some lavender. It calms it down.",
+  "obligatoires": [
+   "mission",
+   "bring",
+   "lavender",
+   "calms"
+  ]
+ },
+ "m2": {
+  "texte": "In the elevator, of course, I spilled my coffee... on the lavender.",
+  "attendu": "In the elevator, of course, I spilled my coffee on the lavender.",
+  "obligatoires": [
+   "elevator",
+   "spilled",
+   "coffee",
+   "lavender"
+  ]
+ },
+ "m3": {
+  "texte": "It sniffed the flowers. Then it stared at me... for a long time.",
+  "attendu": "It sniffed the flowers. Then it stared at me for a long time.",
+  "obligatoires": [
+   "sniffed",
+   "flowers",
+   "stared",
+   "long"
+  ]
+ },
+ "m4": {
+  "texte": "Then it raised its hand... toward my face.",
+  "attendu": "Then it raised its hand toward my face.",
+  "obligatoires": [
+   "raised",
+   "hand",
+   "face"
+  ]
+ },
+ "m5": {
+  "texte": "And the lights went out.",
+  "attendu": "And the lights went out.",
+  "obligatoires": [
+   "lights",
+   "out"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 4. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 4... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 4. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l4"
+  ],
+  [
+   "l5"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
