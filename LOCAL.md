@@ -29,7 +29,9 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
    - `commentaires fr` puis `commentaires en` : sur chaque vidéo de la langue **déjà en ligne** depuis moins de 3 jours
      (FR sortie à 18h30 le jour même, EN sortie à 00h30 la nuit précédente), **publier et épingler le commentaire**
      (section « COMMENTAIRE ÉPINGLÉ »), faire les remerciements (`=== MERCI ===`) et répondre aux premiers commentaires
-     (règles de la skill §10, 6 bis et 7 bis). Vérifier d'abord sur la page ce qui est déjà fait (jamais deux fois). Ne rien programmer.
+     (règles de la skill §10, 6 bis et 7 bis). **YouTube en premier** (la plateforme qui marche le mieux) : répondre à tous les
+     commentaires sans réponse de moins de 7 jours, sur toutes les vidéos de la chaîne (20 max par passage) ; puis TikTok et Instagram
+     (3 à 5 par vidéo). Vérifier d'abord sur la page ce qui est déjà fait (jamais deux fois). Ne rien programmer.
    PC éteint à 21h : le passage est sauté et rattrapé le lendemain (fenêtre de 3 jours pour les commentaires).
    Chaque passage peut aussi se lancer à la main : `publier_local.sh publie` ou `publier_local.sh commentaires fr|en`.
 
