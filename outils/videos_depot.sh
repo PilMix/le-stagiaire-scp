@@ -6,7 +6,7 @@
 #   bash videos_depot.sh envoyer FICHIER...    -> ajoute/remplace des fichiers (MP4 < 24 Mo, TXT)
 #   bash videos_depot.sh retirer NOM...        -> supprime des fichiers (ex. jour01-scp096-fr.mp4)
 set -e
-URL="${SCP_DEPOT:-https://github.com/PilMix/le-stagiaire-scp}"; D=/home/claude/videos_depot
+URL="${SCP_DEPOT:-https://github.com/PilMix/le-stagiaire-scp}"; D="${SCP_VIDEOS_TMP:-/home/claude/videos_depot}"
 prep() {
   rm -rf "$D"; mkdir -p "$D"; cd "$D"; git init -q; git remote add origin "$URL"
   git config user.name "PilMix"; git config user.email "PilMix@users.noreply.github.com"
