@@ -19,19 +19,22 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 3. **Connexion des comptes** : ouvrir chaque profil sur TikTok, Instagram, YouTube ; **l'utilisateur tape lui-même ses identifiants**
    (Claude ne saisit jamais de mot de passe ni ne résout de CAPTCHA). Vérifier ensuite le pseudo affiché sur chaque site.
 4. Tester une publication réelle **avec l'utilisateur** (un épisode, une langue, une plateforme) avant d'automatiser.
-5. Automatiser (seulement après le test réussi), `crontab -e`, heure de Paris :
+5. Automatiser (seulement après le test réussi), `crontab -e`, heure de Paris. **Un seul passage par jour, à 21h** :
+   le PC n'est allumé que jusqu'à 22h environ (ni 18h45 ni 00h45 possibles).
    ```
-   45 18 * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh commentaires fr
-   45 0  * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh commentaires en
-   0 21  * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh publie
+   0 21 * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh soir
    ```
-   - `commentaires fr|en` (15 min après la sortie de 18h30 / 00h30) : sur la vidéo du jour de cette langue, **publier et épingler
-     le commentaire** (section « COMMENTAIRE ÉPINGLÉ »), faire les remerciements (`=== MERCI ===`) et répondre aux premiers
-     commentaires (règles de la skill §10, 6 bis et 7 bis). Ne rien programmer.
-   - `publie` (21h) : tout le reste (programmer les nouveaux épisodes, autres réponses, votes, statistiques).
+   `soir` enchaîne, sous un verrou et avec arrêt forcé à 21h50 :
+   - `publie` : programmer les nouveaux épisodes, statistiques, votes (`demandes.csv`), autres réponses.
+   - `commentaires fr` puis `commentaires en` : sur chaque vidéo de la langue **déjà en ligne** depuis moins de 3 jours
+     (FR sortie à 18h30 le jour même, EN sortie à 00h30 la nuit précédente), **publier et épingler le commentaire**
+     (section « COMMENTAIRE ÉPINGLÉ »), faire les remerciements (`=== MERCI ===`) et répondre aux premiers commentaires
+     (règles de la skill §10, 6 bis et 7 bis). Vérifier d'abord sur la page ce qui est déjà fait (jamais deux fois). Ne rien programmer.
+   PC éteint à 21h : le passage est sauté et rattrapé le lendemain (fenêtre de 3 jours pour les commentaires).
+   Chaque passage peut aussi se lancer à la main : `publier_local.sh publie` ou `publier_local.sh commentaires fr|en`.
 
 ## Méthode « publie » (remplace l'import manuel de la skill §10 étape 3)
-- Suivre la skill **stagiaire-scp-charte** §10, mais : récupérer les vidéos avec `bash outils/videos_depot.sh recuperer ~/le-stagiaire-scp/a_publier`,
+- Suivre la skill **stagiaire-scp-charte** §10, mais : récupérer les vidéos avec `bash outils/videos_depot.sh recuperer "$HOME/SCP Video Claude/videos"` (les `.txt` y restent après leur retrait de la branche `videos` : le passage commentaires les relit),
   puis importer le MP4 **directement** avec l'outil d'envoi de fichier de Playwright (`browser_file_upload`) sur le champ d'import.
 - Langue ↔ profil **strictement** : `-fr.mp4` seulement via `playwright-fr`, etc. Vérifier le pseudo affiché avant chaque import.
 - Comportement humain : une action à la fois, pas de rafale ; **une plateforme à la fois**. CAPTCHA, connexion demandée,
