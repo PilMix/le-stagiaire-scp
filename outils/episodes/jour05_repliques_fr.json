@@ -1,0 +1,201 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 5. La roulette choisit mon {SCP}.",
+   "Jour... 5. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 5. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} deux. La Chambre Vivante !",
+   "Et c'est... le {SCP} deux. La Chambre Vivante !"
+  ],
+  "attendu": "Et c'est le SCP-2. La chambre vivante !",
+  "obligatoires": [
+   "chambre",
+   "vivante"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Euclide. Dehors, c'est une énorme masse de chair... avec une écoutille en fer.",
+   "Classe : Euclide. Dehors : une énorme masse de chair... avec une écoutille en fer."
+  ],
+  "attendu": "Classe Euclide. Dehors, c'est une énorme masse de chair avec une écoutille en fer.",
+  "obligatoires": [
+   "classe",
+   "dehors",
+   "chair",
+   "ecoutille",
+   "fer"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "Dedans, un petit appartement. Et ceux qui entrent seuls... deviennent des meubles.",
+   "Dedans : un petit appartement. Et ceux qui entrent seuls... deviennent des meubles."
+  ],
+  "attendu": "Dedans, un petit appartement. Et ceux qui entrent seuls deviennent des meubles.",
+  "obligatoires": [
+   "dedans",
+   "appartement",
+   "seuls",
+   "meubles"
+  ]
+ },
+ "l4": {
+  "texte": "Pour survivre : ne jamais lâcher la main de ton binôme.",
+  "attendu": "Pour survivre, ne jamais lâcher la main de ton binôme.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "lacher",
+   "main"
+  ]
+ },
+ "l5": {
+  "texte": "Seul, même une seconde... et tu fais partie de la déco.",
+  "attendu": "Seul, même une seconde, et tu fais partie de la déco.",
+  "obligatoires": [
+   "seul",
+   "seconde",
+   "partie",
+   "deco"
+  ]
+ },
+ "m1": {
+  "texte": "Ma mission : compter les meubles. Main dans la main avec un agent.",
+  "attendu": "Ma mission, compter les meubles. Main dans la main avec un agent.",
+  "obligatoires": [
+   "mission",
+   "compter",
+   "meubles",
+   "agent"
+  ]
+ },
+ "m2": {
+  "texte": "Deux lampes. Un tapis. Une télé. Une radio. Un pouf.",
+  "attendu": "Deux lampes, un tapis, une télé, une radio, un pouf.",
+  "obligatoires": [
+   "lampes",
+   "tapis",
+   "tele",
+   "radio",
+   "pouf"
+  ]
+ },
+ "m3": {
+  "texte": "Et là, évidemment... j'ai renversé mon café.",
+  "attendu": "Et là, évidemment, j'ai renversé mon café.",
+  "obligatoires": [
+   "evidemment",
+   "renverse",
+   "cafe"
+  ]
+ },
+ "m4": {
+  "texte": "J'ai lâché sa main. Une seconde. Juste une.",
+  "attendu": "J'ai lâché sa main. Une seconde. Juste une.",
+  "obligatoires": [
+   "lache",
+   "main",
+   "seconde",
+   "juste"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "Quand je me suis retourné... l'agent avait disparu.",
+   "Quand je me suis retourné, l'agent... avait disparu."
+  ],
+  "attendu": "Quand je me suis retourné, l'agent avait disparu.",
+  "obligatoires": [
+   "retourne",
+   "agent",
+   "disparu"
+  ]
+ },
+ "m6": {
+  "texte": "Et dans un coin, il y avait un deuxième pouf... avec un badge dessus.",
+  "attendu": "Et dans un coin, il y avait un deuxième pouf avec un badge dessus.",
+  "obligatoires": [
+   "coin",
+   "deuxieme",
+   "pouf",
+   "badge"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "Puis le courant a sauté... et la porte a commencé à se fermer.",
+   "Puis le courant a sauté. Et la porte... a commencé à se fermer."
+  ],
+  "attendu": "Puis le courant a sauté et la porte a commencé à se fermer.",
+  "obligatoires": [
+   "courant",
+   "saute",
+   "porte",
+   "fermer"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 5. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 5... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 5. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "scp",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

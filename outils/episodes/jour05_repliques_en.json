@@ -1,0 +1,191 @@
+{
+ "l1": {
+  "texte": [
+   "Day 5. The roulette picks my {SCP}.",
+   "Day... 5. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 5. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} two. The Living Room!",
+   "And it's... {SCP} two. The Living Room!"
+  ],
+  "attendu": "And it's SCP-2. The Living Room!",
+  "obligatoires": [
+   "living",
+   "room"
+  ]
+ },
+ "l3": {
+  "texte": "Class: Euclid. Outside, it's a huge lump of flesh... with an iron hatch.",
+  "attendu": "Class Euclid. Outside, it's a huge lump of flesh with an iron hatch.",
+  "obligatoires": [
+   "class",
+   "outside",
+   "flesh",
+   "iron",
+   "hatch"
+  ]
+ },
+ "l3b": {
+  "texte": "Inside, there's a tiny apartment. And anyone who goes in alone... becomes furniture.",
+  "attendu": "Inside, there's a tiny apartment. And anyone who goes in alone becomes furniture.",
+  "obligatoires": [
+   "inside",
+   "apartment",
+   "alone",
+   "furniture"
+  ]
+ },
+ "l4": {
+  "texte": "To survive: never let go of your partner's hand.",
+  "attendu": "To survive, never let go of your partner's hand.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "partner",
+   "hand"
+  ]
+ },
+ "l5": {
+  "texte": "Alone, even for one second... and you're part of the decor.",
+  "attendu": "Alone, even for one second, and you're part of the decor.",
+  "obligatoires": [
+   "alone",
+   "second",
+   "part",
+   "decor"
+  ]
+ },
+ "m1": {
+  "texte": "My mission: count the furniture. Holding hands with an agent.",
+  "attendu": "My mission, count the furniture. Holding hands with an agent.",
+  "obligatoires": [
+   "mission",
+   "count",
+   "furniture",
+   "hands",
+   "agent"
+  ]
+ },
+ "m2": {
+  "texte": "Two lamps. A rug. A TV. A radio. A beanbag.",
+  "attendu": "Two lamps, a rug, a TV, a radio, a beanbag.",
+  "obligatoires": [
+   "lamps",
+   "rug",
+   "radio",
+   "beanbag"
+  ]
+ },
+ "m3": {
+  "texte": "And then, of course... I spilled my coffee.",
+  "attendu": "And then, of course, I spilled my coffee.",
+  "obligatoires": [
+   "course",
+   "spilled",
+   "coffee"
+  ]
+ },
+ "m4": {
+  "texte": "I let go of his hand. One second. Just one.",
+  "attendu": "I let go of his hand. One second. Just one.",
+  "obligatoires": [
+   "let",
+   "hand",
+   "second",
+   "just"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "When I turned around... the agent had vanished.",
+   "When I turned around, the agent... had vanished."
+  ],
+  "attendu": "When I turned around, the agent had vanished.",
+  "obligatoires": [
+   "turned",
+   "agent",
+   "vanished"
+  ]
+ },
+ "m6": {
+  "texte": "And in the corner, there was a second beanbag... wearing a badge.",
+  "attendu": "And in the corner, there was a second beanbag wearing a badge.",
+  "obligatoires": [
+   "corner",
+   "second",
+   "beanbag",
+   "badge"
+  ]
+ },
+ "m7": {
+  "texte": "Then the power went out... and the door started to close.",
+  "attendu": "Then the power went out and the door started to close.",
+  "obligatoires": [
+   "power",
+   "out",
+   "door",
+   "close"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 5. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 5... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 5. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
