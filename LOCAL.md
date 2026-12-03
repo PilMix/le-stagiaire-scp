@@ -13,7 +13,7 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 
 ## Installation (une fois, avec l'utilisateur présent)
 1. Vérifier `node -v` (≥ 18) et `git`. Cloner ce dépôt dans `~/le-stagiaire-scp` (authentification GitHub faite par l'utilisateur, ex. `gh auth login`).
-2. Ajouter les 3 serveurs MCP (vérifier la syntaxe exacte avec `claude mcp add --help` et `npx @playwright/mcp@latest --help`) :
+2. Ajouter les 2 serveurs MCP (vérifier la syntaxe exacte avec `claude mcp add --help` et `npx @playwright/mcp@latest --help`) :
    `claude mcp add playwright-fr -- npx @playwright/mcp@latest --browser chrome --user-data-dir ~/.scp-profils/fr`
    (idem `en`). Fenêtre visible (pas headless) : moins de blocages anti-robot.
 3. **Connexion des comptes** : ouvrir chaque profil sur TikTok, Instagram, YouTube ; **l'utilisateur tape lui-même ses identifiants**
