@@ -34,7 +34,7 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
    Chaque passage peut aussi se lancer à la main : `publier_local.sh publie` ou `publier_local.sh commentaires fr|en`.
 
 ## Méthode « publie » (remplace l'import manuel de la skill §10 étape 3)
-- Suivre la skill **stagiaire-scp-charte** §10, mais : récupérer les vidéos avec `bash outils/videos_depot.sh recuperer "$HOME/SCP Video Claude/videos"` (les `.txt` y restent après leur retrait de la branche `videos` : le passage commentaires les relit),
+- Suivre la skill **stagiaire-scp-charte** §10, mais : récupérer les vidéos avec `bash outils/videos_depot.sh recuperer ~/le-stagiaire-scp/a_publier` (dossier ignoré par git ; Playwright n'importe que des fichiers du dépôt ; les `.txt` y restent après leur retrait de la branche `videos` : le passage commentaires les relit ; ne jamais vider ce dossier),
   puis importer le MP4 **directement** avec l'outil d'envoi de fichier de Playwright (`browser_file_upload`) sur le champ d'import.
 - Langue ↔ profil **strictement** : `-fr.mp4` seulement via `playwright-fr`, etc. Vérifier le pseudo affiché avant chaque import.
 - Comportement humain : une action à la fois, pas de rafale ; **une plateforme à la fois**. CAPTCHA, connexion demandée,

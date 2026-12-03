@@ -21,7 +21,7 @@ passage() {   # passage publie | passage commentaires fr|en
   echo "=== $(date '+%F %T') $* (limite $FIN) ===" >> "$J"
   local P
   if [ "$1" = "commentaires" ]; then
-    P="Passage commentaires ($2) : lis LOCAL.md et la skill stagiaire-scp-charte. Profil playwright-$2 uniquement. Pour chaque vidéo $2 déjà en ligne depuis moins de 3 jours (heure de programmation passée dans etat/suivi.csv) : publie et épingle le commentaire de la section COMMENTAIRE ÉPINGLÉ du fichier .txt de la vidéo (dans « $HOME/SCP Video Claude/videos/ »), fais les remerciements s'il y en a, réponds aux premiers commentaires. Vérifie d'abord sur la page ce qui est déjà fait : ne publie jamais deux fois le même commentaire et ne réponds jamais deux fois à la même personne. Ne programme rien."
+    P="Passage commentaires ($2) : lis LOCAL.md et la skill stagiaire-scp-charte. Profil playwright-$2 uniquement. Pour chaque vidéo $2 déjà en ligne depuis moins de 3 jours (heure de programmation passée dans etat/suivi.csv) : publie et épingle le commentaire de la section COMMENTAIRE ÉPINGLÉ du fichier .txt de la vidéo (dans ~/le-stagiaire-scp/a_publier/), fais les remerciements s'il y en a, réponds aux premiers commentaires. Vérifie d'abord sur la page ce qui est déjà fait : ne publie jamais deux fois le même commentaire et ne réponds jamais deux fois à la même personne. Ne programme rien."
   else
     P="publie : lis LOCAL.md et suis la skill stagiaire-scp-charte (programmation, statistiques, demandes). Le commentaire épinglé et les premières réponses sont faits par le passage commentaires qui suit : ne les fais pas ici."
   fi
