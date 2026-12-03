@@ -4,7 +4,7 @@ Ce dépôt est la **source de vérité** du projet. La méthode complète (chart
 publication) est dans la skill **stagiaire-scp-charte** : la lire avant toute action.
 
 ## Contenu
-- `etat/suivi.csv` — `jour;scp;langue;fichier;tiktok;instagram;youtube;duree` (une ligne par langue : fr, en, es).
+- `etat/suivi.csv` — `jour;scp;langue;fichier;tiktok;instagram;youtube;duree` (une ligne par langue : fr, en).
 - `etat/demandes.csv` — `date;plateforme;scp;nb;exemple` (SCP demandés en commentaire, 6 plateformes).
 - Branche **`videos`** (pas `main`) — épisodes produits mais pas encore programmés partout : `jourNN-scpXXX-fr.mp4/.txt`,
   `-en.mp4/.txt`, MP4 < 24 Mo (`outils/compresser.sh`). Gérée **uniquement** par `outils/videos_depot.sh`
