@@ -19,7 +19,16 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 3. **Connexion des comptes** : ouvrir chaque profil sur TikTok, Instagram, YouTube ; **l'utilisateur tape lui-même ses identifiants**
    (Claude ne saisit jamais de mot de passe ni ne résout de CAPTCHA). Vérifier ensuite le pseudo affiché sur chaque site.
 4. Tester une publication réelle **avec l'utilisateur** (un épisode, une langue, une plateforme) avant d'automatiser.
-5. Automatiser : script `outils/publier_local.sh` + une ligne `crontab -e` (`0 21 * * *`), seulement après le test réussi.
+5. Automatiser (seulement après le test réussi), `crontab -e`, heure de Paris :
+   ```
+   45 18 * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh commentaires fr
+   45 0  * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh commentaires en
+   0 21  * * * bash $HOME/le-stagiaire-scp/outils/publier_local.sh publie
+   ```
+   - `commentaires fr|en` (15 min après la sortie de 18h30 / 00h30) : sur la vidéo du jour de cette langue, **publier et épingler
+     le commentaire** (section « COMMENTAIRE ÉPINGLÉ »), faire les remerciements (`=== MERCI ===`) et répondre aux premiers
+     commentaires (règles de la skill §10, 6 bis et 7 bis). Ne rien programmer.
+   - `publie` (21h) : tout le reste (programmer les nouveaux épisodes, autres réponses, votes, statistiques).
 
 ## Méthode « publie » (remplace l'import manuel de la skill §10 étape 3)
 - Suivre la skill **stagiaire-scp-charte** §10, mais : récupérer les vidéos avec `bash outils/videos_depot.sh recuperer ~/le-stagiaire-scp/a_publier`,
