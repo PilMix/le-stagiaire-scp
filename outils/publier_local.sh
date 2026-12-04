@@ -5,6 +5,9 @@
 # cron n'a ni PATH complet ni acces a l'ecran : on les fournit ici.
 export PATH="$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
 export DISPLAY="${DISPLAY:-:0}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+# autorisation d'acces a l'ecran (son nom change a chaque ouverture de session GNOME)
+[ -n "$XAUTHORITY" ] || XAUTHORITY="$(ls -t "$XDG_RUNTIME_DIR"/.mutter-Xwaylandauth.* 2>/dev/null | head -1)"
+export XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}"
 export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
 export DISABLE_AUTOUPDATER=1                        # une mise a jour en plein passage casse claude
 export SCP_DEPOT="git@github.com:PilMix/le-stagiaire-scp.git" SCP_VIDEOS_TMP="$HOME/.cache/scp-videos_depot"
