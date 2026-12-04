@@ -1,0 +1,185 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 6. La roulette choisit mon {SCP}.",
+   "Jour... 6. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 6. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} trois mille huit. Le magasin infini !",
+   "Et c'est... le {SCP} trois mille huit. Le magasin infini !"
+  ],
+  "attendu": "Et c'est le SCP-3008. Le magasin infini !",
+  "obligatoires": [
+   "magasin",
+   "infini"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Euclide. Tu passes la porte... et la sortie disparaît.",
+   "Classe : Euclide. Tu passes la porte, et... la sortie disparaît."
+  ],
+  "attendu": "Classe Euclide. Tu passes la porte et la sortie disparaît.",
+  "obligatoires": [
+   "classe",
+   "porte",
+   "sortie",
+   "disparait"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Les employés n'ont pas de visage. Le jour, ils sont gentils. La nuit... beaucoup moins.",
+   "Les employés n'ont pas de visage. Le jour, ils sont gentils... La nuit, beaucoup moins."
+  ],
+  "attendu": "Les employés n'ont pas de visage. Le jour, ils sont gentils. La nuit, beaucoup moins.",
+  "obligatoires": [
+   "employes",
+   "visage",
+   "jour",
+   "gentils",
+   "nuit",
+   "moins"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "Pour survivre : quand la lumière s'éteint, cache-toi.",
+   "Pour survivre : quand la lumière s'éteint... cache-toi."
+  ],
+  "attendu": "Pour survivre, quand la lumière s'éteint, cache-toi.",
+  "obligatoires": [
+   "survivre",
+   "lumiere",
+   "eteint",
+   "cache"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : acheter une chaise. Une seule.",
+   "Ma mission : acheter une chaise... Une seule."
+  ],
+  "attendu": "Ma mission, acheter une chaise. Une seule.",
+  "obligatoires": [
+   "mission",
+   "acheter",
+   "chaise",
+   "seule"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "Trois heures plus tard, j'avais la chaise. Mais plus la sortie.",
+   "Trois heures plus tard... j'avais la chaise. Mais plus la sortie."
+  ],
+  "attendu": "Trois heures plus tard, j'avais la chaise, mais plus la sortie.",
+  "obligatoires": [
+   "trois",
+   "heures",
+   "chaise",
+   "sortie"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Et là, une annonce : le magasin est fermé.",
+   "Et là... une annonce : le magasin est fermé."
+  ],
+  "attendu": "Et là, une annonce. Le magasin est fermé.",
+  "obligatoires": [
+   "annonce",
+   "magasin",
+   "ferme"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "Je me suis caché dans une armoire. Mais mon café a coulé sous la porte.",
+   "Je me suis caché dans une armoire... Mais mon café a coulé sous la porte."
+  ],
+  "attendu": "Je me suis caché dans une armoire, mais mon café a coulé sous la porte.",
+  "obligatoires": [
+   "cache",
+   "armoire",
+   "cafe",
+   "coule",
+   "porte"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "Et des pas... se sont arrêtés juste devant.",
+   "Et des pas se sont arrêtés... juste devant."
+  ],
+  "attendu": "Et des pas se sont arrêtés juste devant.",
+  "obligatoires": [
+   "pas",
+   "arretes",
+   "devant"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 6. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 6... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 6. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "f1"
+  ]
+ ],
+ "p1": {
+  "texte": [
+   "Ah non... presque...",
+   "Ah... non... Presque..."
+  ],
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ }
+}

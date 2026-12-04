@@ -1,0 +1,185 @@
+{
+ "l1": {
+  "texte": [
+   "Day 6. The roulette picks my {SCP}.",
+   "Day... 6. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 6. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} thirty-oh-eight. The Infinite Store!",
+   "And it's... {SCP} thirty-oh-eight. The Infinite Store!"
+  ],
+  "attendu": "And it's SCP 3008. The Infinite Store!",
+  "obligatoires": [
+   "infinite",
+   "store"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Euclid. You walk through the door... and the exit disappears.",
+   "Class: Euclid. You walk through the door, and... the exit disappears."
+  ],
+  "attendu": "Class Euclid. You walk through the door and the exit disappears.",
+  "obligatoires": [
+   "class",
+   "door",
+   "exit",
+   "disappears"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "The staff have no faces. By day, they're friendly. By night... not so much.",
+   "The staff have no faces. By day, they're friendly... By night, not so much."
+  ],
+  "attendu": "The staff have no faces. By day, they're friendly. By night, not so much.",
+  "obligatoires": [
+   "staff",
+   "faces",
+   "day",
+   "friendly",
+   "night",
+   "much"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "To survive: when the lights go out, hide.",
+   "To survive: when the lights go out... hide."
+  ],
+  "attendu": "To survive, when the lights go out, hide.",
+  "obligatoires": [
+   "survive",
+   "lights",
+   "out",
+   "hide"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: buy one chair. Just one.",
+   "My mission: buy one chair... Just one."
+  ],
+  "attendu": "My mission, buy one chair. Just one.",
+  "obligatoires": [
+   "mission",
+   "buy",
+   "chair",
+   "just"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "Three hours later, I had the chair. But no exit.",
+   "Three hours later... I had the chair. But no exit."
+  ],
+  "attendu": "Three hours later, I had the chair, but no exit.",
+  "obligatoires": [
+   "three",
+   "hours",
+   "chair",
+   "exit"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Then, an announcement: the store is now closed.",
+   "Then... an announcement: the store is now closed."
+  ],
+  "attendu": "Then, an announcement. The store is now closed.",
+  "obligatoires": [
+   "announcement",
+   "store",
+   "closed"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "I hid in a wardrobe. But my coffee leaked under the door.",
+   "I hid in a wardrobe... But my coffee leaked under the door."
+  ],
+  "attendu": "I hid in a wardrobe, but my coffee leaked under the door.",
+  "obligatoires": [
+   "hid",
+   "wardrobe",
+   "coffee",
+   "leaked",
+   "door"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "And footsteps... stopped right in front of it.",
+   "And footsteps stopped... right in front of it."
+  ],
+  "attendu": "And footsteps stopped right in front of it.",
+  "obligatoires": [
+   "footsteps",
+   "stopped",
+   "front"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 6. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 6... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 6. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1",
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4",
+   "m5"
+  ],
+  [
+   "f1"
+  ]
+ ],
+ "p1": {
+  "texte": [
+   "Oh no... almost...",
+   "Oh... no... Almost..."
+  ],
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ }
+}
