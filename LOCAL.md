@@ -44,3 +44,12 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 - Label IA, couverture (1re image), légende, programmation, commentaire épinglé, réponses, remerciements, statistiques,
   `etat/*.csv` : exactement comme la skill.
 - Journal : ajouter une ligne par publication dans `~/le-stagiaire-scp-publication.log`.
+- **Statistiques** (skill §10 étape 8) : une ligne par vidéo et par relevé dans `etat/stats.csv`, avec en plus la **rétention**,
+  lue sur la page d'analyse de chaque vidéo (cellule vide si la plateforme ne l'affiche pas, jamais de chiffre deviné) :
+  - `duree_moy` : durée moyenne de visionnage, en secondes (TikTok « Temps de visionnage moyen », YouTube « Durée moyenne
+    de visionnage », Instagram « Temps de visionnage moyen »).
+  - `pct_complet` : % de vues jusqu'au bout (TikTok « A regardé la vidéo en entier » ; YouTube « Pourcentage moyen
+    visionné » ; Instagram si affiché).
+  - `pct_garde` : % qui ont choisi de regarder au lieu de passer (YouTube Shorts « Ont regardé » vs « Ont swipé » ;
+    vide ailleurs).
+  YouTube : relever aussi `likes` dans l'analyse de la vidéo (la liste ne les affiche pas).
