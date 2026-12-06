@@ -1,0 +1,238 @@
+{
+ "l1": {
+  "texte": [
+   "Day 7. The roulette picks my {SCP}.",
+   "Day... 7. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 7. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Oh no... almost...",
+   "Oh... no... Almost..."
+  ],
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} one thirty-one. The Eye Pods!",
+   "And it's... {SCP} one thirty-one. The Eye Pods!"
+  ],
+  "attendu": "And it's SCP-131. The Eye Pods!",
+  "obligatoires": [
+   "eye",
+   "pods"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Safe. Two little teardrops, one foot tall... with one big blue eye.",
+   "Class: Safe. Two little teardrops, one foot tall, with one big blue eye."
+  ],
+  "attendu": "Class Safe. Two little teardrops, one foot tall, with one big blue eye.",
+  "obligatoires": [
+   "class",
+   "safe",
+   "teardrops",
+   "foot",
+   "blue",
+   "eye"
+  ]
+ },
+ "l3b": {
+  "texte": "They roll super fast, with no brakes. And they never blink.",
+  "attendu": "They roll super fast, with no brakes. And they never blink.",
+  "obligatoires": [
+   "roll",
+   "fast",
+   "brake",
+   "never",
+   "blink"
+  ]
+ },
+ "l4": {
+  "texte": "To survive: never pet them.",
+  "attendu": "To survive, never pet them.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "pet"
+  ]
+ },
+ "l5": {
+  "texte": "Just one cuddle... and they follow you everywhere. Even where they shouldn't.",
+  "attendu": "Just one cuddle and they follow you everywhere. Even where they shouldn't.",
+  "obligatoires": [
+   "cuddle",
+   "follow",
+   "everywhere",
+   "shouldn"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: deliver a coffee... all the way to the Keter wing.",
+   "My mission: deliver a coffee, all the way to the Keter wing."
+  ],
+  "attendu": "My mission, deliver a coffee all the way to the Keter wing.",
+  "obligatoires": [
+   "mission",
+   "deliver",
+   "coffee",
+   "wing"
+  ]
+ },
+ "m2": {
+  "texte": "Then two little eyes came rolling up to me. So cute.",
+  "attendu": "Then two little eyes came rolling up to me. So cute.",
+  "obligatoires": [
+   "little",
+   "eyes",
+   "rolling",
+   "cute"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "So I gave it a cuddle. A tiny one.",
+   "So... I gave it a cuddle. A tiny one."
+  ],
+  "attendu": "So I gave it a cuddle. A tiny one.",
+  "obligatoires": [
+   "gave",
+   "cuddle",
+   "tiny"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "Of course... they followed me. The elevator, the hallway, all the way to the Keter door.",
+   "Of course, they followed me. The elevator... the hallway... all the way to the Keter door."
+  ],
+  "attendu": "Of course, they followed me. The elevator, the hallway, all the way to the Keter door.",
+  "obligatoires": [
+   "course",
+   "followed",
+   "elevator",
+   "hallway",
+   "door"
+  ]
+ },
+ "m5": {
+  "texte": "At the door, they started panicking at my feet.",
+  "attendu": "At the door, they started panicking at my feet.",
+  "obligatoires": [
+   "door",
+   "started",
+   "panicking",
+   "feet"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "They crashed into my legs... and I spilled the coffee.",
+   "They crashed into my legs. And I spilled the coffee."
+  ],
+  "attendu": "They crashed into my legs and I spilled the coffee.",
+  "obligatoires": [
+   "crashed",
+   "legs",
+   "spilled",
+   "coffee"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "That's when I understood. The door... was already open.",
+   "That's when I understood... The door was already open."
+  ],
+  "attendu": "That's when I understood. The door was already open.",
+  "obligatoires": [
+   "understood",
+   "door",
+   "already",
+   "open"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "They rolled in front of me. And stared into the dark... without blinking.",
+   "They rolled in front of me... and stared into the dark. Without blinking."
+  ],
+  "attendu": "They rolled in front of me and stared into the dark without blinking.",
+  "obligatoires": [
+   "rolled",
+   "front",
+   "stared",
+   "dark",
+   "blinking"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 7. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 7... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 7. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

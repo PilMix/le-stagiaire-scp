@@ -1,0 +1,238 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 7. La roulette choisit mon {SCP}.",
+   "Jour... 7. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 7. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Ah non... presque...",
+   "Ah... non... Presque..."
+  ],
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} cent trente et un. Les Yeux sur Roues !",
+   "Et c'est... le {SCP} cent trente et un. Les Yeux sur Roues !"
+  ],
+  "attendu": "Et c'est le SCP-131. Les yeux sur roues !",
+  "obligatoires": [
+   "yeux",
+   "roues"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Sûr. Deux petites gouttes de trente centimètres... avec un seul gros œil bleu.",
+   "Classe : Sûr. Deux petites gouttes, trente centimètres... et un seul gros œil bleu."
+  ],
+  "attendu": "Classe sûr. Deux petites gouttes de 30 cm avec un seul gros œil bleu.",
+  "obligatoires": [
+   "classe",
+   "gouttes",
+   "seul",
+   "bleu"
+  ]
+ },
+ "l3b": {
+  "texte": "Ils roulent super vite, sans freins. Et ils ne clignent jamais.",
+  "attendu": "Ils roulent super vite, sans freins. Et ils ne clignent jamais.",
+  "obligatoires": [
+   "roul",
+   "vite",
+   "frein",
+   "clign",
+   "jamais"
+  ]
+ },
+ "l4": {
+  "texte": "Pour survivre : ne jamais les caresser.",
+  "attendu": "Pour survivre, ne jamais les caresser.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "caresser"
+  ]
+ },
+ "l5": {
+  "texte": "Un seul câlin... et ils te suivent partout. Même là où il ne faut pas.",
+  "attendu": "Un seul câlin et ils te suivent partout. Même là où il ne faut pas.",
+  "obligatoires": [
+   "calin",
+   "suiv",
+   "partout",
+   "faut"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : livrer un café... tout au fond du secteur interdit.",
+   "Ma mission : livrer un café, tout au fond du secteur interdit."
+  ],
+  "attendu": "Ma mission, livrer un café tout au fond du secteur interdit.",
+  "obligatoires": [
+   "mission",
+   "livrer",
+   "cafe",
+   "secteur",
+   "interdit"
+  ]
+ },
+ "m2": {
+  "texte": "Et là, deux petits yeux sont arrivés en roulant. Trop mignons.",
+  "attendu": "Et là, deux petits yeux sont arrivés en roulant. Trop mignons.",
+  "obligatoires": [
+   "petits",
+   "yeux",
+   "roul",
+   "mignon"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Alors je lui ai fait un câlin. Un tout petit.",
+   "Alors... je lui ai fait un câlin. Un tout petit."
+  ],
+  "attendu": "Alors je lui ai fait un câlin. Un tout petit.",
+  "obligatoires": [
+   "alors",
+   "fait",
+   "calin",
+   "petit"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "Évidemment... ils m'ont suivi. L'ascenseur, le couloir, jusqu'à la porte interdite.",
+   "Évidemment, ils m'ont suivi. L'ascenseur... le couloir... jusqu'à la porte interdite."
+  ],
+  "attendu": "Évidemment, ils m'ont suivi. L'ascenseur, le couloir, jusqu'à la porte interdite.",
+  "obligatoires": [
+   "evidemment",
+   "suivi",
+   "ascenseur",
+   "couloir",
+   "interdite"
+  ]
+ },
+ "m5": {
+  "texte": "Devant la porte, ils se sont mis à paniquer à mes pieds.",
+  "attendu": "Devant la porte, ils se sont mis à paniquer à mes pieds.",
+  "obligatoires": [
+   "devant",
+   "porte",
+   "paniquer",
+   "pieds"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "Ils me sont rentrés dans les jambes... et j'ai renversé tout mon café.",
+   "Ils me sont rentrés dans les jambes. Et j'ai renversé tout mon café."
+  ],
+  "attendu": "Ils me sont rentrés dans les jambes et j'ai renversé tout mon café.",
+  "obligatoires": [
+   "rentre",
+   "jambes",
+   "renverse",
+   "cafe"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "Et c'est là que j'ai compris. La porte... était déjà ouverte.",
+   "Et c'est là que j'ai compris... La porte était déjà ouverte."
+  ],
+  "attendu": "Et c'est là que j'ai compris. La porte était déjà ouverte.",
+  "obligatoires": [
+   "compris",
+   "porte",
+   "deja",
+   "ouverte"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "Ils ont roulé devant moi. Et ils ont fixé le noir... sans cligner.",
+   "Ils ont roulé devant moi... et ils ont fixé le noir. Sans cligner."
+  ],
+  "attendu": "Ils ont roulé devant moi et ils ont fixé le noir sans cligner.",
+  "obligatoires": [
+   "roul",
+   "devant",
+   "fix",
+   "noir",
+   "cligner"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 7. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 7... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 7. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
