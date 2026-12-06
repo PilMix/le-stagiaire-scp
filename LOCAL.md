@@ -63,3 +63,6 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 - **Label IA Instagram** : Business Suite ne le propose pas. Au passage commentaires qui suit la sortie, ouvrir le reel sur
   instagram.com (profil de la langue) → « … » → Modifier → « Ajouter une mention IA » si l'option existe, puis enregistrer.
   Si elle n'existe pas après publication : le noter dans le compte rendu (l'utilisateur le fera depuis l'app).
+- **Légendes TikTok : une publication programmée ne peut plus être modifiée.** Coller la légende en une fois (pas de frappe
+  rapide ligne par ligne, qui perd des lignes), puis **relire la légende entière à l'écran** (accroche, phrase d'envoi,
+  4 hashtags, crédits) avant de cliquer sur « Programmer ». Si elle est incomplète : corriger avant, jamais après.
