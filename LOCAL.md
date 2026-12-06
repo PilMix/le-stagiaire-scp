@@ -53,3 +53,13 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
   - `pct_garde` : % qui ont choisi de regarder au lieu de passer (YouTube Shorts « Ont regardé » vs « Ont swipé » ;
     vide ailleurs).
   YouTube : relever aussi `likes` dans l'analyse de la vidéo (la liste ne les affiche pas).
+- **Instagram = Meta Business Suite** (le site instagram.com ne sait pas programmer, même en compte professionnel).
+  Les 2 comptes sont professionnels « Créateur » et connectés à Business Suite dans leur profil (fr : @le.stagiaire.scp0,
+  en : @the.scp.intern). Chemin validé le 06/12/2026 : `https://business.facebook.com/latest/home` → vérifier le compte
+  Instagram sélectionné en haut à gauche → « Create reel » → « Add Video » + `browser_file_upload` → « Caption reel »
+  (section `=== INSTAGRAM ===`) → Thumbnail « Choose suggested », 1re image → « Next » → « Next » → « Schedule » → date,
+  puis heures / minutes / AM-PM saisis champ par champ, lentement (fuseau du navigateur = Paris) → « Schedule ».
+  Vérifier dans l'onglet « Scheduled ». Publier sur Instagram seulement : ne jamais créer de page Facebook.
+- **Label IA Instagram** : Business Suite ne le propose pas. Au passage commentaires qui suit la sortie, ouvrir le reel sur
+  instagram.com (profil de la langue) → « … » → Modifier → « Ajouter une mention IA » si l'option existe, puis enregistrer.
+  Si elle n'existe pas après publication : le noter dans le compte rendu (l'utilisateur le fera depuis l'app).
