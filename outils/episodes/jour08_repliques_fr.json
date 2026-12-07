@@ -1,0 +1,248 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 8. La roulette choisit mon {SCP}.",
+   "Jour... 8. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 8. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Ah non... presque...",
+   "Ah... non... Presque..."
+  ],
+  "attendu": "Ah non, presque.",
+  "obligatoires": [
+   "presque"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} cent six. Le Vieil Homme.",
+   "Et c'est... le {SCP} cent six. Le Vieil Homme."
+  ],
+  "attendu": "Et c'est le SCP-106. Le vieil homme.",
+  "obligatoires": [
+   "vieil",
+   "homme"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Kéter. Il passe à travers les murs... et tout ce qu'il touche se met à rouiller.",
+   "Classe : Kéter. Il passe à travers les murs, et tout ce qu'il touche... se met à rouiller."
+  ],
+  "attendu": "Classe Keter. Il passe à travers les murs et tout ce qu'il touche se met à rouiller.",
+  "obligatoires": [
+   "classe",
+   "travers",
+   "murs",
+   "touche",
+   "rouiller"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "Il ne chasse pas par faim. Il chasse... pour s'amuser.",
+   "Il ne chasse pas par faim... Il chasse pour s'amuser."
+  ],
+  "attendu": "Il ne chasse pas par faim. Il chasse pour s'amuser.",
+  "obligatoires": [
+   "chasse",
+   "faim",
+   "amuser"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Pour survivre : s'il ne bouge plus...",
+   "Pour survivre : s'il ne bouge plus..."
+  ],
+  "attendu": "Pour survivre, s'il ne bouge plus.",
+  "obligatoires": [
+   "survivre",
+   "bouge"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "C'est qu'il t'a déjà choisi.",
+   "C'est qu'il t'a... déjà choisi."
+  ],
+  "attendu": "C'est qu'il t'a déjà choisi.",
+  "obligatoires": [
+   "deja",
+   "choisi"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : vérifier qu'il dort toujours. Il n'a pas bougé depuis trois mois.",
+   "Ma mission : vérifier qu'il dort toujours... Il n'a pas bougé depuis trois mois."
+  ],
+  "attendu": "Ma mission, vérifier qu'il dort toujours. Il n'a pas bougé depuis 3 mois.",
+  "obligatoires": [
+   "mission",
+   "verifier",
+   "dort",
+   "bouge",
+   "mois"
+  ]
+ },
+ "m2": {
+  "texte": "Sa cellule flotte dans le vide, au milieu de projecteurs géants.",
+  "attendu": "Sa cellule flotte dans le vide, au milieu de projecteurs géants.",
+  "obligatoires": [
+   "cellule",
+   "flotte",
+   "vide",
+   "projecteurs"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Il était là. Immobile. Il ne respirait même pas.",
+   "Il était là... Immobile. Il ne respirait même pas."
+  ],
+  "attendu": "Il était là. Immobile. Il ne respirait même pas.",
+  "obligatoires": [
+   "immobile",
+   "respirait"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "J'ai voulu noter l'heure... et j'ai renversé mon café sur le pupitre.",
+   "J'ai voulu noter l'heure. Et j'ai renversé mon café sur le pupitre."
+  ],
+  "attendu": "J'ai voulu noter l'heure et j'ai renversé mon café sur le pupitre.",
+  "obligatoires": [
+   "noter",
+   "heure",
+   "renverse",
+   "cafe",
+   "pupitre"
+  ]
+ },
+ "m5": {
+  "texte": "Tous les projecteurs se sont allumés d'un coup.",
+  "attendu": "Tous les projecteurs se sont allumés d'un coup.",
+  "obligatoires": [
+   "projecteurs",
+   "allume",
+   "coup"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "Quand j'ai rouvert les yeux... la cellule était vide.",
+   "Quand j'ai rouvert les yeux, la cellule était vide."
+  ],
+  "attendu": "Quand j'ai rouvert les yeux, la cellule était vide.",
+  "obligatoires": [
+   "rouvert",
+   "yeux",
+   "cellule",
+   "vide"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "Sur le mur, une tache noire. Puis une autre. Elles descendaient vers moi.",
+   "Sur le mur... une tache noire. Puis une autre. Elles descendaient vers moi."
+  ],
+  "attendu": "Sur le mur, une tache noire. Puis une autre. Elles descendaient vers moi.",
+  "obligatoires": [
+   "mur",
+   "tache",
+   "noire",
+   "descendaient"
+  ]
+ },
+ "m8": {
+  "texte": "Le superviseur m'a envoyé un seul message.",
+  "attendu": "Le superviseur m'a envoyé un seul message.",
+  "obligatoires": [
+   "superviseur",
+   "message"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "Alors... je n'ai pas regardé en bas.",
+   "Alors, je n'ai pas regardé en bas."
+  ],
+  "attendu": "Alors je n'ai pas regardé en bas.",
+  "obligatoires": [
+   "regarde",
+   "bas"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 8. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 8... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 8. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

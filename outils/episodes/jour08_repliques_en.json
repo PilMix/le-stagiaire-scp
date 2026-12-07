@@ -1,0 +1,251 @@
+{
+ "l1": {
+  "texte": [
+   "Day 8. The roulette picks my {SCP}.",
+   "Day... 8. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 8. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "p1": {
+  "texte": [
+   "Oh no... almost...",
+   "Oh... no... Almost..."
+  ],
+  "attendu": "Oh no, almost.",
+  "obligatoires": [
+   "almost"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} one-oh-six. The Old Man.",
+   "And it's... {SCP} one-oh-six. The Old Man."
+  ],
+  "attendu": "And it's SCP-106. The Old Man.",
+  "obligatoires": [
+   "old",
+   "man"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Keter. He walks through walls... and everything he touches turns to rust.",
+   "Class: Keter. He walks through walls, and everything he touches... turns to rust."
+  ],
+  "attendu": "Class Keter. He walks through walls and everything he touches turns to rust.",
+  "obligatoires": [
+   "class",
+   "through",
+   "walls",
+   "touches",
+   "rust"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "He doesn't hunt because he's hungry. He hunts... for fun.",
+   "He doesn't hunt because he's hungry... He hunts for fun."
+  ],
+  "attendu": "He doesn't hunt because he's hungry. He hunts for fun.",
+  "obligatoires": [
+   "hunt",
+   "hungry",
+   "fun"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "To survive: if he stops moving...",
+   "To survive: if he stops moving..."
+  ],
+  "attendu": "To survive, if he stops moving.",
+  "obligatoires": [
+   "survive",
+   "stops",
+   "moving"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "It means he's already chosen you.",
+   "It means... he's already chosen you."
+  ],
+  "attendu": "It means he's already chosen you.",
+  "obligatoires": [
+   "already",
+   "chosen"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: check that he's still asleep. He hasn't moved in three months.",
+   "My mission: check that he's still asleep... He hasn't moved in three months."
+  ],
+  "attendu": "My mission, check that he's still asleep. He hasn't moved in 3 months.",
+  "obligatoires": [
+   "mission",
+   "check",
+   "asleep",
+   "moved",
+   "months"
+  ]
+ },
+ "m2": {
+  "texte": "His cell floats in midair, surrounded by giant floodlights.",
+  "attendu": "His cell floats in midair, surrounded by giant floodlights.",
+  "obligatoires": [
+   "cell",
+   "floats",
+   "giant",
+   "light"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "He was just there. Perfectly still. Not even breathing.",
+   "He was just there... Perfectly still. Not even breathing."
+  ],
+  "attendu": "He was just there. Perfectly still. Not even breathing.",
+  "obligatoires": [
+   "still",
+   "breathing"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "I tried to write down the time... and spilled my coffee all over the console.",
+   "I tried to write down the time. And spilled my coffee all over the console."
+  ],
+  "attendu": "I tried to write down the time and spilled my coffee all over the console.",
+  "obligatoires": [
+   "write",
+   "time",
+   "spilled",
+   "coffee",
+   "console"
+  ]
+ },
+ "m5": {
+  "texte": "Every single floodlight turned on at once.",
+  "attendu": "Every single floodlight turned on at once.",
+  "obligatoires": [
+   "every",
+   "light",
+   "once"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "When I opened my eyes... the cell was empty.",
+   "When I opened my eyes, the cell was empty."
+  ],
+  "attendu": "When I opened my eyes, the cell was empty.",
+  "obligatoires": [
+   "opened",
+   "eyes",
+   "cell",
+   "empty"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "On the wall, a black stain. Then another one. They were crawling down toward me.",
+   "On the wall... a black stain. Then another one. They were crawling down toward me."
+  ],
+  "attendu": "On the wall, a black stain. Then another one. They were crawling down toward me.",
+  "obligatoires": [
+   "wall",
+   "black",
+   "stain",
+   "another",
+   "toward"
+  ]
+ },
+ "m8": {
+  "texte": "My supervisor sent me one single message.",
+  "attendu": "My supervisor sent me one single message.",
+  "obligatoires": [
+   "supervisor",
+   "message"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "So... I didn't look down.",
+   "So, I didn't look down."
+  ],
+  "attendu": "So I didn't look down.",
+  "obligatoires": [
+   "didn",
+   "look",
+   "down"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 8. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 8... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 8. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "p1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
