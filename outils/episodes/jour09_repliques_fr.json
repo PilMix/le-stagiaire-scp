@@ -1,0 +1,247 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 9. La roulette choisit mon {SCP}.",
+   "Jour... 9. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 9. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} zéro zéro un. Le Gardien de la Porte.",
+   "Et c'est... le {SCP} zéro zéro un. Le Gardien de la Porte."
+  ],
+  "attendu": "Et c'est le SCP-001. Le gardien de la porte.",
+  "obligatoires": [
+   "gardien",
+   "porte"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Kéter. Un géant de trois cents mètres, avec des ailes de lumière... et une épée en feu.",
+   "Classe : Kéter. Un géant de trois cents mètres... avec des ailes de lumière, et une épée en feu."
+  ],
+  "attendu": "Classe Keter. Un géant de 300 mètres, avec des ailes de lumière et une épée en feu.",
+  "obligatoires": [
+   "classe",
+   "geant",
+   "ailes",
+   "lumiere",
+   "epee",
+   "feu"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "Il garde une porte. Et personne ne sait ce qu'il y a derrière.",
+   "Il garde une porte... Et personne ne sait ce qu'il y a derrière."
+  ],
+  "attendu": "Il garde une porte. Et personne ne sait ce qu'il y a derrière.",
+  "obligatoires": [
+   "garde",
+   "porte",
+   "personne",
+   "derriere"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Pour survivre : ne t'approche jamais à moins d'un kilomètre.",
+   "Pour survivre : ne t'approche jamais... à moins d'un kilomètre."
+  ],
+  "attendu": "Pour survivre, ne t'approche jamais à moins d'un kilomètre.",
+  "obligatoires": [
+   "survivre",
+   "approche",
+   "jamais",
+   "kilometre"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "Sinon... tu n'existes plus.",
+   "Sinon, tu n'existes plus."
+  ],
+  "attendu": "Sinon, tu n'existes plus.",
+  "obligatoires": [
+   "sinon",
+   "existes"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : récupérer un drone tombé dans le désert, juste à côté de la limite.",
+   "Ma mission : récupérer un drone tombé dans le désert... juste à côté de la limite."
+  ],
+  "attendu": "Ma mission, récupérer un drone tombé dans le désert, juste à côté de la limite.",
+  "obligatoires": [
+   "mission",
+   "drone",
+   "desert",
+   "limite"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "Cent mètres de marge. Facile.",
+   "Cent mètres de marge... Facile."
+  ],
+  "attendu": "100 mètres de marge. Facile.",
+  "obligatoires": [
+   "marge",
+   "facile"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "De loin, il avait l'air de dormir. La tête baissée, l'épée vers le sol.",
+   "De loin... il avait l'air de dormir. La tête baissée, l'épée vers le sol."
+  ],
+  "attendu": "De loin, il avait l'air de dormir. La tête baissée, l'épée vers le sol.",
+  "obligatoires": [
+   "loin",
+   "dormir",
+   "tete",
+   "epee",
+   "sol"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "J'ai ramassé le drone. Et là... une voix a parlé dans ma tête.",
+   "J'ai ramassé le drone. Et là, une voix a parlé... dans ma tête."
+  ],
+  "attendu": "J'ai ramassé le drone. Et là, une voix a parlé dans ma tête.",
+  "obligatoires": [
+   "ramasse",
+   "drone",
+   "voix",
+   "tete"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "Elle a dit un seul mot.",
+   "Elle a dit... un seul mot."
+  ],
+  "attendu": "Elle a dit un seul mot.",
+  "obligatoires": [
+   "seul",
+   "mot"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "J'ai sursauté... et tout mon café a fini sur l'appareil.",
+   "J'ai sursauté, et tout mon café a fini sur l'appareil."
+  ],
+  "attendu": "J'ai sursauté et tout mon café a fini sur l'appareil.",
+  "obligatoires": [
+   "sursaute",
+   "cafe",
+   "fini",
+   "appareil"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "Quand l'écran s'est rallumé... ma marge avait disparu.",
+   "Quand l'écran s'est rallumé, ma marge avait disparu."
+  ],
+  "attendu": "Quand l'écran s'est rallumé, ma marge avait disparu.",
+  "obligatoires": [
+   "ecran",
+   "rallume",
+   "marge",
+   "disparu"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "Je n'avais pas bougé. C'est lui... qui avait avancé.",
+   "Je n'avais pas bougé... C'est lui qui avait avancé."
+  ],
+  "attendu": "Je n'avais pas bougé. C'est lui qui avait avancé.",
+  "obligatoires": [
+   "bouge",
+   "lui",
+   "avance"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "Et il a relevé la tête.",
+   "Et il a relevé... la tête."
+  ],
+  "attendu": "Et il a relevé la tête.",
+  "obligatoires": [
+   "releve",
+   "tete"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 9. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 9... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 9. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

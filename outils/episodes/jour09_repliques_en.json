@@ -1,0 +1,248 @@
+{
+ "l1": {
+  "texte": [
+   "Day 9. The roulette picks my {SCP}.",
+   "Day... 9. The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 9. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} zero-zero-one. The Gate Guardian.",
+   "And it's... {SCP} zero-zero-one. The Gate Guardian."
+  ],
+  "attendu": "And it's SCP-001. The Gate Guardian.",
+  "obligatoires": [
+   "gate",
+   "guardian"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Keter. A giant, three hundred meters tall, with wings of light... and a sword made of fire.",
+   "Class: Keter. A giant, three hundred meters tall... with wings of light, and a sword made of fire."
+  ],
+  "attendu": "Class Keter. A giant, 300 meters tall, with wings of light and a sword made of fire.",
+  "obligatoires": [
+   "class",
+   "giant",
+   "wings",
+   "light",
+   "sword",
+   "fire"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "He guards a gate. And nobody knows what's behind it.",
+   "He guards a gate... And nobody knows what's behind it."
+  ],
+  "attendu": "He guards a gate. And nobody knows what's behind it.",
+  "obligatoires": [
+   "guards",
+   "gate",
+   "nobody",
+   "behind"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "To survive: never get within one kilometer of him.",
+   "To survive: never get within... one kilometer of him."
+  ],
+  "attendu": "To survive, never get within one kilometer of him.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "within",
+   "kilometer"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "Or else... you stop existing.",
+   "Or else, you stop existing."
+  ],
+  "attendu": "Or else, you stop existing.",
+  "obligatoires": [
+   "else",
+   "stop",
+   "existing"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: fetch a drone that crashed in the desert, right next to the line.",
+   "My mission: fetch a drone that crashed in the desert... right next to the line."
+  ],
+  "attendu": "My mission, fetch a drone that crashed in the desert, right next to the line.",
+  "obligatoires": [
+   "mission",
+   "drone",
+   "desert",
+   "line"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "A hundred meters to spare. Easy.",
+   "A hundred meters to spare... Easy."
+  ],
+  "attendu": "100 meters to spare. Easy.",
+  "obligatoires": [
+   "spare",
+   "easy"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "From far away, he looked asleep. Head bowed, sword pointing down.",
+   "From far away... he looked asleep. Head bowed, sword pointing down."
+  ],
+  "attendu": "From far away, he looked asleep. Head bowed, sword pointing down.",
+  "obligatoires": [
+   "far",
+   "asleep",
+   "head",
+   "sword",
+   "down"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "I picked up the drone. And then... a voice spoke inside my head.",
+   "I picked up the drone. And then, a voice spoke... inside my head."
+  ],
+  "attendu": "I picked up the drone. And then, a voice spoke inside my head.",
+  "obligatoires": [
+   "picked",
+   "drone",
+   "voice",
+   "head"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "It said one single word.",
+   "It said... one single word."
+  ],
+  "attendu": "It said one single word.",
+  "obligatoires": [
+   "single",
+   "word"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "I jumped... and spilled my coffee all over the GPS.",
+   "I jumped, and spilled my coffee all over the GPS."
+  ],
+  "attendu": "I jumped and spilled my coffee all over the GPS.",
+  "obligatoires": [
+   "jumped",
+   "spilled",
+   "coffee",
+   "gps"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "When the screen came back on... my margin was gone.",
+   "When the screen came back on, my margin was gone."
+  ],
+  "attendu": "When the screen came back on, my margin was gone.",
+  "obligatoires": [
+   "screen",
+   "back",
+   "margin",
+   "gone"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "I hadn't moved. He had... stepped closer.",
+   "I hadn't moved... He had stepped closer."
+  ],
+  "attendu": "I hadn't moved. He had stepped closer.",
+  "obligatoires": [
+   "moved",
+   "stepped",
+   "closer"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "And he raised his head.",
+   "And he raised... his head."
+  ],
+  "attendu": "And he raised his head.",
+  "obligatoires": [
+   "raised",
+   "head"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 9. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 9... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 9. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
