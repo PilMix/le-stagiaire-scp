@@ -1,0 +1,231 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 10. La roulette choisit mon {SCP}.",
+   "Jour... 10. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 10. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} deux cent quatre-vingt-douze. Le Sablier.",
+   "Et c'est... le {SCP} deux cent quatre-vingt-douze. Le Sablier."
+  ],
+  "attendu": "Et c'est le SCP-292. Le sablier.",
+  "obligatoires": [
+   "sablier"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Euclide. Un petit sablier en laiton. Soixante secondes de sable.",
+   "Classe : Euclide. Un petit sablier en laiton... Soixante secondes de sable."
+  ],
+  "attendu": "Classe Euclide. Un petit sablier en laiton. 60 secondes de sable.",
+  "obligatoires": [
+   "classe",
+   "sablier",
+   "laiton",
+   "secondes",
+   "sable"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Si tu le retournes une deuxième fois avant la fin... le temps recule.",
+   "Si tu le retournes une deuxième fois, avant la fin, le temps recule."
+  ],
+  "attendu": "Si tu le retournes une deuxième fois avant la fin, le temps recule.",
+  "obligatoires": [
+   "retournes",
+   "deuxieme",
+   "temps",
+   "recule"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "Pour survivre : ne le retourne jamais deux fois dans la même minute.",
+   "Pour survivre : ne le retourne jamais... deux fois dans la même minute."
+  ],
+  "attendu": "Pour survivre, ne le retourne jamais deux fois dans la même minute.",
+  "obligatoires": [
+   "survivre",
+   "retourne",
+   "jamais",
+   "minute"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : le changer de coussin. Sans le retourner. Sans le faire tomber.",
+   "Ma mission : le changer de coussin... Sans le retourner. Sans le faire tomber."
+  ],
+  "attendu": "Ma mission, le changer de coussin. Sans le retourner. Sans le faire tomber.",
+  "obligatoires": [
+   "mission",
+   "coussin",
+   "retourner",
+   "tomber"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "Facile. Je l'ai soulevé... tout doucement.",
+   "Facile. Je l'ai soulevé, tout doucement."
+  ],
+  "attendu": "Facile. Je l'ai soulevé tout doucement.",
+  "obligatoires": [
+   "facile",
+   "souleve",
+   "doucement"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Et là... mon pied a trouvé mon gobelet de café.",
+   "Et là, mon pied a trouvé... mon gobelet de café."
+  ],
+  "attendu": "Et là, mon pied a trouvé mon gobelet de café.",
+  "obligatoires": [
+   "pied",
+   "gobelet",
+   "cafe"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "Le sablier a touché le sol. Et tout s'est mis à reculer.",
+   "Le sablier a touché le sol... Et tout s'est mis à reculer."
+  ],
+  "attendu": "Le sablier a touché le sol. Et tout s'est mis à reculer.",
+  "obligatoires": [
+   "sablier",
+   "sol",
+   "reculer"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "J'étais de nouveau devant la porte. Avec mon café. Plein.",
+   "J'étais de nouveau devant la porte... Avec mon café. Plein."
+  ],
+  "attendu": "J'étais de nouveau devant la porte. Avec mon café. Plein.",
+  "obligatoires": [
+   "nouveau",
+   "porte",
+   "cafe",
+   "plein"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "Sur la note, quelqu'un avait ajouté une ligne.",
+   "Sur la note... quelqu'un avait ajouté une ligne."
+  ],
+  "attendu": "Sur la note, quelqu'un avait ajouté une ligne.",
+  "obligatoires": [
+   "note",
+   "ajoute",
+   "ligne"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "C'était mon écriture.",
+   "C'était... mon écriture."
+  ],
+  "attendu": "C'était mon écriture.",
+  "obligatoires": [
+   "ecriture"
+  ],
+  "question": false
+ },
+ "m8": {
+  "texte": [
+   "Et sur le mur... des centaines de petits traits. Tous de ma main.",
+   "Et sur le mur, des centaines de petits traits... Tous de ma main."
+  ],
+  "attendu": "Et sur le mur, des centaines de petits traits. Tous de ma main.",
+  "obligatoires": [
+   "mur",
+   "centaines",
+   "traits",
+   "main"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "Le sablier ne veut pas tomber. Alors il recommence.",
+   "Le sablier ne veut pas tomber... Alors il recommence."
+  ],
+  "attendu": "Le sablier ne veut pas tomber. Alors il recommence.",
+  "obligatoires": [
+   "sablier",
+   "tomber",
+   "recommence"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... jour 10, j'ai survécu. Enfin, je crois. Tu me mets quel {SCP} demain ? Dis-le en commentaire.",
+   "Bon. Jour 10... j'ai survécu. Enfin, je crois. Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, jour 10, j'ai survécu. Enfin, je crois. Tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "jour",
+   "survecu",
+   "crois",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

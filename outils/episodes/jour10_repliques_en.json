@@ -1,0 +1,238 @@
+{
+ "l1": {
+  "texte": [
+   "Day 10. The roulette picks my {SCP} for today.",
+   "Day... 10. The roulette picks my {SCP} for today."
+  ],
+  "attendu": "Day 10. The roulette picks my SCP for today.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks",
+   "today"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} two ninety-two. The Hourglass.",
+   "And it's... {SCP} two ninety-two. The Hourglass."
+  ],
+  "attendu": "And it's SCP-292. The Hourglass.",
+  "obligatoires": [
+   "hourglass"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Euclid. A tiny brass hourglass. Sixty seconds of sand.",
+   "Class: Euclid. A tiny brass hourglass... Sixty seconds of sand."
+  ],
+  "attendu": "Class Euclid. A tiny brass hourglass. 60 seconds of sand.",
+  "obligatoires": [
+   "class",
+   "brass",
+   "hourglass",
+   "seconds",
+   "sand"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Flip it a second time before it runs out... and time goes backwards.",
+   "Flip it a second time, before it runs out, and time goes backwards."
+  ],
+  "attendu": "Flip it a second time before it runs out, and time goes backwards.",
+  "obligatoires": [
+   "flip",
+   "second",
+   "time",
+   "backwards"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "To survive: never flip it twice in the same minute.",
+   "To survive: never flip it... twice in the same minute."
+  ],
+  "attendu": "To survive, never flip it twice in the same minute.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "flip",
+   "twice",
+   "minute"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: move it to a new cushion. Don't flip it. Don't drop it.",
+   "My mission: move it to a new cushion... Don't flip it. Don't drop it."
+  ],
+  "attendu": "My mission, move it to a new cushion. Don't flip it. Don't drop it.",
+  "obligatoires": [
+   "mission",
+   "cushion",
+   "flip",
+   "drop"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "Easy. I lifted it... very, very slowly.",
+   "Easy. I lifted it, very, very slowly."
+  ],
+  "attendu": "Easy. I lifted it very, very slowly.",
+  "obligatoires": [
+   "easy",
+   "lifted",
+   "slowly"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "And then... my foot found my coffee cup.",
+   "And then, my foot found... my coffee cup."
+  ],
+  "attendu": "And then, my foot found my coffee cup.",
+  "obligatoires": [
+   "foot",
+   "found",
+   "coffee",
+   "cup"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "The hourglass hit the floor. And everything started to rewind.",
+   "The hourglass hit the floor... And everything started to rewind."
+  ],
+  "attendu": "The hourglass hit the floor. And everything started to rewind.",
+  "obligatoires": [
+   "hourglass",
+   "floor",
+   "everything",
+   "rewind"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "I was back at the door. With my coffee. Full.",
+   "I was back at the door... With my coffee. Full."
+  ],
+  "attendu": "I was back at the door. With my coffee. Full.",
+  "obligatoires": [
+   "back",
+   "door",
+   "coffee",
+   "full"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "On the note, someone had added a line.",
+   "On the note... someone had added a line."
+  ],
+  "attendu": "On the note, someone had added a line.",
+  "obligatoires": [
+   "note",
+   "someone",
+   "added",
+   "line"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "It was my handwriting.",
+   "It was... my handwriting."
+  ],
+  "attendu": "It was my handwriting.",
+  "obligatoires": [
+   "handwriting"
+  ],
+  "question": false
+ },
+ "m8": {
+  "texte": [
+   "And on the wall... hundreds of little tally marks. All mine.",
+   "And on the wall, hundreds of little tally marks... All mine."
+  ],
+  "attendu": "And on the wall, hundreds of little tally marks. All mine.",
+  "obligatoires": [
+   "wall",
+   "hundreds",
+   "tally",
+   "marks",
+   "mine"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "The hourglass doesn't want to fall. So it starts over.",
+   "The hourglass doesn't want to fall... So it starts over."
+  ],
+  "attendu": "The hourglass doesn't want to fall. So it starts over.",
+  "obligatoires": [
+   "hourglass",
+   "want",
+   "fall",
+   "starts",
+   "over"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 10. I think. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 10... I think. Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 10. I think. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "think",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "l4",
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3"
+  ],
+  [
+   "m4"
+  ],
+  [
+   "m5"
+  ],
+  [
+   "m6",
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
