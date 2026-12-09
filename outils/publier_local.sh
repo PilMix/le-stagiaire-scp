@@ -32,7 +32,7 @@ passage() {   # passage publie | passage commentaires fr|en
     --allowedTools "mcp__playwright-fr__*" "mcp__playwright-en__*" "Skill" "Read" "Edit" "Write" "Glob" "Grep" \
     "Bash(git *)" "Bash(bash outils/videos_depot.sh *)" "Bash(ls *)" "Bash(cat *)" "Bash(date *)" "Bash(echo *)" \
     >> "$J" 2>&1
-  [ $? -eq 124 ] && echo "=== $(date '+%F %T') $* : arrete a $FIN (temps ecoule) ===" >> "$J"
+  [ $? -eq 124 ] && echo "=== $(date '+%F %T') $* : arrete a $FIN (temps ecoule) ===" >> "$J"; return 0
 }
 
 case "$1" in
