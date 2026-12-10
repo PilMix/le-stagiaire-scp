@@ -1,0 +1,258 @@
+{
+ "l1": {
+  "texte": [
+   "Day 11. The roulette picks my {SCP} for today.",
+   "Day... 11. The roulette picks my {SCP} for today."
+  ],
+  "attendu": "Day 11. The roulette picks my SCP for today.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks",
+   "today"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "And it's {SCP} one thirty-two. The Broken Desert.",
+   "And it's... {SCP} one thirty-two. The Broken Desert."
+  ],
+  "attendu": "And it's SCP-132. The Broken Desert.",
+  "obligatoires": [
+   "broken",
+   "desert"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Class: Safe. Glass pyramids, each with a real piece of desert inside.",
+   "Class: Safe. Glass pyramids... each with a real piece of desert inside."
+  ],
+  "attendu": "Class Safe. Glass pyramids, each with a real piece of desert inside.",
+  "obligatoires": [
+   "class",
+   "safe",
+   "glass",
+   "pyramids",
+   "desert",
+   "inside"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "The creatures in there can't see you.",
+   "The creatures in there... can't see you."
+  ],
+  "attendu": "The creatures in there can't see you.",
+  "obligatoires": [
+   "creatures",
+   "see"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "People kept them on their desks. Until one fell.",
+   "People kept them on their desks... Until one fell."
+  ],
+  "attendu": "People kept them on their desks. Until one fell.",
+  "obligatoires": [
+   "people",
+   "kept",
+   "desks",
+   "fell"
+  ]
+ },
+ "l4b": {
+  "texte": [
+   "A sandstorm... right inside the office.",
+   "A sandstorm, right inside the office."
+  ],
+  "attendu": "A sandstorm right inside the office.",
+  "obligatoires": [
+   "sand",
+   "storm",
+   "inside",
+   "office"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "To survive: never, ever drop one.",
+   "To survive: never... ever drop one."
+  ],
+  "attendu": "To survive, never ever drop one.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "drop"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "My mission: sort through thirty-seven pyramids. Nobody knows who sent them.",
+   "My mission: sort through thirty-seven pyramids... Nobody knows who sent them."
+  ],
+  "attendu": "My mission, sort through 37 pyramids. Nobody knows who sent them.",
+  "obligatoires": [
+   "mission",
+   "sort",
+   "through",
+   "pyramids",
+   "nobody"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "It's a puzzle. When two pieces touch, the desert gets bigger.",
+   "It's a puzzle... When two pieces touch, the desert gets bigger."
+  ],
+  "attendu": "It's a puzzle. When two pieces touch, the desert gets bigger.",
+  "obligatoires": [
+   "puzzle",
+   "pieces",
+   "touch",
+   "desert",
+   "bigger"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Except thirteen of them... had red sand.",
+   "Except thirteen of them had... red sand."
+  ],
+  "attendu": "Except 13 of them had red sand.",
+  "obligatoires": [
+   "except",
+   "red",
+   "sand"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "It was not Earth. It was Mars.",
+   "It was not Earth... It was Mars."
+  ],
+  "attendu": "It was not Earth. It was Mars.",
+  "obligatoires": [
+   "not",
+   "earth",
+   "mars"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "And in the sand, there were... footprints.",
+   "And in the sand... there were footprints."
+  ],
+  "attendu": "And in the sand, there were footprints.",
+  "obligatoires": [
+   "sand",
+   "footprints"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "They were coming toward me.",
+   "They were coming... toward me."
+  ],
+  "attendu": "They were coming toward me.",
+  "obligatoires": [
+   "coming",
+   "me"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "I jumped back. And my coffee hit the pyramid.",
+   "I jumped back... And my coffee hit the pyramid."
+  ],
+  "attendu": "I jumped back. And my coffee hit the pyramid.",
+  "obligatoires": [
+   "jumped",
+   "back",
+   "coffee",
+   "pyramid"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "It shattered. No sandstorm. Nothing at all.",
+   "It shattered... No sandstorm. Nothing at all."
+  ],
+  "attendu": "It shattered. No sandstorm. Nothing at all.",
+  "obligatoires": [
+   "shattered",
+   "storm",
+   "nothing"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "Just one footprint... on the wrong side of the glass.",
+   "Just one footprint, on the wrong side of the glass."
+  ],
+  "attendu": "Just one footprint on the wrong side of the glass.",
+  "obligatoires": [
+   "footprint",
+   "wrong",
+   "side",
+   "glass"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "I survived day 11... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "I survived day 11. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l4b"
+  ],
+  [
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5",
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 11. La roulette choisit mon {SCP}.",
+   "Jour... 11. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 11. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Et c'est le {SCP} cent trente-deux. Le Désert brisé.",
+   "Et c'est... le {SCP} cent trente-deux. Le Désert brisé."
+  ],
+  "attendu": "Et c'est le SCP-132. Le désert brisé.",
+  "obligatoires": [
+   "desert",
+   "bris"
+  ]
+ },
+ "l3": {
+  "texte": [
+   "Classe : Sûr. Des pyramides de verre, avec un vrai morceau de désert dedans.",
+   "Classe : Sûr. Des pyramides de verre... avec un vrai morceau de désert dedans."
+  ],
+  "attendu": "Classe sûre. Des pyramides de verre avec un vrai morceau de désert dedans.",
+  "obligatoires": [
+   "classe",
+   "pyramides",
+   "verre",
+   "morceau",
+   "desert"
+  ]
+ },
+ "l3b": {
+  "texte": [
+   "Les bêtes qui y vivent ne peuvent pas te voir.",
+   "Les bêtes qui y vivent... ne peuvent pas te voir."
+  ],
+  "attendu": "Les bêtes qui y vivent ne peuvent pas te voir.",
+  "obligatoires": [
+   "betes",
+   "vivent",
+   "voir"
+  ]
+ },
+ "l4": {
+  "texte": [
+   "Ça servait à décorer les bureaux. Jusqu'au jour où l'une d'elles est tombée.",
+   "Ça servait à décorer les bureaux... Jusqu'au jour où l'une d'elles est tombée."
+  ],
+  "attendu": "Ça servait à décorer les bureaux. Jusqu'au jour où l'une d'elles est tombée.",
+  "obligatoires": [
+   "servait",
+   "decorer",
+   "bureaux",
+   "tombe"
+  ]
+ },
+ "l4b": {
+  "texte": [
+   "Tempête de sable... en plein bureau.",
+   "Tempête de sable, en plein bureau."
+  ],
+  "attendu": "Tempête de sable en plein bureau.",
+  "obligatoires": [
+   "tempete",
+   "sable",
+   "plein",
+   "bureau"
+  ]
+ },
+ "l5": {
+  "texte": [
+   "Pour survivre : ne la fais jamais tomber.",
+   "Pour survivre : ne la fais jamais... tomber."
+  ],
+  "attendu": "Pour survivre, ne la fais jamais tomber.",
+  "obligatoires": [
+   "survivre",
+   "jamais",
+   "tomber"
+  ]
+ },
+ "m1": {
+  "texte": [
+   "Ma mission : trier un carton de trente-sept pyramides. Personne ne sait qui l'a envoyé.",
+   "Ma mission : trier un carton de trente-sept pyramides... Personne ne sait qui l'a envoyé."
+  ],
+  "attendu": "Ma mission, trier un carton de 37 pyramides. Personne ne sait qui l'a envoyé.",
+  "obligatoires": [
+   "mission",
+   "carton",
+   "pyramides",
+   "personne",
+   "envoye"
+  ]
+ },
+ "m2": {
+  "texte": [
+   "C'est un puzzle. Quand deux morceaux se touchent, le désert s'agrandit.",
+   "C'est un puzzle... Quand deux morceaux se touchent, le désert s'agrandit."
+  ],
+  "attendu": "C'est un puzzle. Quand deux morceaux se touchent, le désert s'agrandit.",
+  "obligatoires": [
+   "puzzle",
+   "morceaux",
+   "touchent",
+   "desert"
+  ]
+ },
+ "m3": {
+  "texte": [
+   "Sauf que treize d'entre elles... avaient du sable rouge.",
+   "Sauf que treize d'entre elles avaient du sable... rouge."
+  ],
+  "attendu": "Sauf que 13 d'entre elles avaient du sable rouge.",
+  "obligatoires": [
+   "sauf",
+   "sable",
+   "rouge"
+  ]
+ },
+ "m4": {
+  "texte": [
+   "Ce n'était pas la Terre. C'était Mars.",
+   "Ce n'était pas la Terre... C'était Mars."
+  ],
+  "attendu": "Ce n'était pas la Terre. C'était Mars.",
+  "obligatoires": [
+   "terre",
+   "mars"
+  ]
+ },
+ "m5": {
+  "texte": [
+   "Et dans le sable, il y avait... des traces de pas.",
+   "Et dans le sable... il y avait des traces de pas."
+  ],
+  "attendu": "Et dans le sable, il y avait des traces de pas.",
+  "obligatoires": [
+   "sable",
+   "traces",
+   "pas"
+  ]
+ },
+ "m6": {
+  "texte": [
+   "Elles venaient vers moi.",
+   "Elles venaient... vers moi."
+  ],
+  "attendu": "Elle venait vers moi.",
+  "obligatoires": [
+   "ven",
+   "moi"
+  ]
+ },
+ "m7": {
+  "texte": [
+   "J'ai reculé d'un coup. Et mon café a heurté la pyramide.",
+   "J'ai reculé d'un coup... Et mon café a heurté la pyramide."
+  ],
+  "attendu": "J'ai reculé d'un coup. Et mon café a heurté la pyramide.",
+  "obligatoires": [
+   "recule",
+   "cafe",
+   "pyramide"
+  ]
+ },
+ "m8": {
+  "texte": [
+   "Elle s'est brisée. Aucune tempête. Rien du tout.",
+   "Elle s'est brisée... Aucune tempête. Rien du tout."
+  ],
+  "attendu": "Elle s'est brisée. Aucune tempête. Rien du tout.",
+  "obligatoires": [
+   "bris",
+   "aucune",
+   "tempete",
+   "rien"
+  ]
+ },
+ "m9": {
+  "texte": [
+   "Juste une trace de pas... du mauvais côté du verre.",
+   "Juste une trace de pas, du mauvais côté du verre."
+  ],
+  "attendu": "Juste une trace de pas, du mauvais côté du verre.",
+  "obligatoires": [
+   "trace",
+   "mauvais",
+   "verre"
+  ]
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour 11. Et toi, tu me mets quel {SCP}, demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 11... Tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 11. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "l3",
+   "l3b"
+  ],
+  [
+   "l4",
+   "l4b"
+  ],
+  [
+   "l5"
+  ],
+  [
+   "m1"
+  ],
+  [
+   "m2"
+  ],
+  [
+   "m3",
+   "m4"
+  ],
+  [
+   "m5",
+   "m6"
+  ],
+  [
+   "m7"
+  ],
+  [
+   "m8"
+  ],
+  [
+   "m9"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

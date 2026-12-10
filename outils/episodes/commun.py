@@ -151,7 +151,7 @@ def ecrit(texte, numeros=()):
 
 def morceaux(texte, maxc=14, maxm=3):
     """Decoupe en morceaux courts (1 a 3 mots, <= maxc caracteres) en majuscules, coupure apres la ponctuation."""
-    mots = texte.upper().replace(" :", " :").replace(" !", " !").replace(" ?", " ?").split()
+    mots = _re.sub(r'\s+([:!?])', '\u00a0\\1', texte.upper()).split(' '); mots = [m for m in mots if m]   # ponctuation collee au mot (espace insecable)
     out, cur = [], []
     for m in mots:
         essai = " ".join(cur + [m])
