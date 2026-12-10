@@ -28,6 +28,11 @@ Sur le PC de l'utilisateur (Claude Code), suivre **`LOCAL.md`** : Playwright MCP
 - Fichiers > 95 Mo interdits (limite GitHub 100 Mo).
 - Les calculs longs se font au premier plan, dans le même tour.
 
+## Prononciation (remarques de l'utilisateur, 10/12/2026 — priment sur la skill)
+- FR : « Keter » se dit **« kétère »** (jamais « kété »). EN : « SCP » se dit lettre par lettre **« ess-see-pee »** (jamais « SSP »).
+- C'est géré par `outils/voix.py` (`prononcer()`) : écrire « Keter » / « Kéter » et `{SCP}` normalement dans les répliques,
+  ne pas mettre de graphie phonétique à la main. Les sous-titres à l'écran gardent « KETER » et « SCP ».
+
 ## Durée et amélioration continue (décisions de l'utilisateur, 05/12/2026 — priment sur la skill)
 - **Toute vidéo dure au moins 61 s, FR comme EN, sans exception** (monétisation TikTok > 1 min). Le « test de durée »
   de la skill (jours pairs 45–50 s) est **arrêté** ; cible 65–75 s. Vérifier avec `ffprobe` avant de déposer.

@@ -21,7 +21,7 @@ MOTEUR = os.environ.get("SCP_MOTEUR", "chatterbox")   # chatterbox (valide le 01
 REF = os.environ.get("SCP_REF", f"{MODELES}/refs/" + {"fr": "voix_stagiaire.wav", "en": "voix_intern.wav", "es": "voix_becario.wav"}[LANGUE])
 ASR = f"{MODELES}/whisper-small/"
 SCP_ECRITURES = {"fr": ["SCP", "Esse-cé-pé", "SCP"] if MOTEUR == "pocket" else ["ès-cé-pé", "Ès-cé-pé", "ès-cé-pé"],
-                 "en": ["SCP"] if MOTEUR == "pocket" else ["S.C.P.", "SCP", "S.C.P."],
+                 "en": ["SCP"] if MOTEUR == "pocket" else ["ess-see-pee", "Ess-see-pee", "ess-see-pee"],  # « S.C.P. » donnait « SSP » (remarque utilisateur 10/12/2026)
                  "es": ["ese-ce-pe", "Ese ce pe", "S.C.P."]}[LANGUE]  # ES : lettres epelees a l'espagnole (a valider a l'ecoute)  # FR : « ès-cé-pé » (« esse » donnait « S-SCP »)
 SEUIL = float(os.environ.get("SCP_SEUIL", "0.88"))          # fidelite minimale d'une replique (0-1)
 MAX_PRISES = 6        # prises par bloc
@@ -87,6 +87,8 @@ def norm(s):
     s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
     s = re.sub(r'\bun\b', '1', s); s = re.sub(r'\bone\b', '1', s)
     for a in ('quatre-vingt-seize', 'quatre vingt seize', 'ninety-six', 'ninety six'): s = s.replace(a, '96')
+    # graphies phonetiques que Whisper peut ecrire pour « SCP » (EN) et « Keter » (FR)
+    s = re.sub(r'\bess[- ]?see[- ]?pee\b', 'scp', s); s = re.sub(r'\bk[e]t[e]?r+e?\b', 'keter', s)
     return re.sub(r'[^a-z0-9]', '', s)
 
 def transcrire(a):
@@ -180,6 +182,14 @@ def couper_amorce(a):
 VITESSE = float(os.environ.get("SCP_VITESSE", "1.1" if MOTEUR == "pocket" else "1.0"))
 
 # ------------------------------------------------------------------ un bloc
+# Prononciations imposees par l'utilisateur (10/12/2026) : FR « Keter » se dit « kétère » (pas « kété ») ;
+# EN « SCP » epele lettre par lettre. S'applique aussi aux « SCP » ecrits en clair dans les textes.
+def prononcer(t, p=0):
+    t = t.replace("{SCP}", SCP_ECRITURES[p % len(SCP_ECRITURES)])
+    if MOTEUR != "pocket": t = re.sub(r"\bS\.C\.P\b\.?|\bSCP\b", SCP_ECRITURES[p % len(SCP_ECRITURES)], t)
+    if LANGUE == "fr": t = re.sub(r"\b[Kk][ée]ter\b", "Kétère", t)
+    return t
+
 def bloc(cles, specs):
     """Genere les repliques `cles` d'une traite, plusieurs prises ; garde la prise dont la PIRE replique est la meilleure."""
     meilleur, score_max = None, -9
@@ -187,7 +197,7 @@ def bloc(cles, specs):
         textes = []
         for k in cles:
             v = specs[k]["texte"]; v = v if isinstance(v, list) else [v]
-            textes.append(v[p % len(v)].replace("{SCP}", SCP_ECRITURES[p % len(SCP_ECRITURES)]))
+            textes.append(prononcer(v[p % len(v)], p))
         amorce = {"fr": "Bon. ", "en": "Okay. ", "es": "Bueno. "}[LANGUE]
         a = couper_amorce(trim(moteur.dire(amorce + " ".join(textes))))
         decoupe = decouper(a, [specs[k] for k in cles])
