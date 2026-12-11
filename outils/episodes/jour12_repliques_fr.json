@@ -1,0 +1,259 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 12. La roulette choisit mon {SCP}.",
+   "Jour... 12. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 12. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Le {SCP} trente-cinq. Le Masque possessif.",
+   "Le {SCP} trente-cinq... Le Masque possessif."
+  ],
+  "attendu": "Le SCP-35. Le masque possessif.",
+  "obligatoires": [
+   "masque",
+   "possessif"
+  ]
+ },
+ "n1": {
+  "texte": [
+   "Tu te réveilles.",
+   "Tu te... réveilles."
+  ],
+  "attendu": "Tu te réveilles.",
+  "obligatoires": [
+   "reveilles"
+  ]
+ },
+ "n2": {
+  "texte": [
+   "Nouveau poste. Gardien de nuit. Aile trente-cinq.",
+   "Nouveau poste... Gardien de nuit. Aile trente-cinq."
+  ],
+  "attendu": "Nouveau poste, gardien de nuit, L35.",
+  "obligatoires": [
+   "poste",
+   "gardien",
+   "nuit"
+  ]
+ },
+ "n3": {
+  "texte": [
+   "Derrière la vitre, un masque blanc. Il sourit.",
+   "Derrière la vitre... un masque blanc. Il sourit."
+  ],
+  "attendu": "Derrière la vitre, un masque blanc. Il sourit.",
+  "obligatoires": [
+   "vitre",
+   "masque",
+   "blanc",
+   "sourit"
+  ]
+ },
+ "n4": {
+  "texte": [
+   "Ta lampe grésille. Quelqu'un dit ton prénom.",
+   "Ta lampe grésille... Quelqu'un dit ton prénom."
+  ],
+  "attendu": "Ta lampe grésille. Quelqu'un dit ton prénom.",
+  "obligatoires": [
+   "lampe",
+   "quelqu",
+   "prenom"
+  ]
+ },
+ "n5": {
+  "texte": [
+   "Le masque pleure. Un liquide noir. Tout ce qu'il touche fond.",
+   "Le masque pleure... Un liquide noir. Tout ce qu'il touche fond."
+  ],
+  "attendu": "Le masque pleure. Un liquide noir. Tout ce qu'il touche fond.",
+  "obligatoires": [
+   "masque",
+   "pleure",
+   "liquide",
+   "noir",
+   "touche",
+   "fond"
+  ]
+ },
+ "n6": {
+  "texte": [
+   "Pour survivre : ne le porte jamais.",
+   "Pour survivre... ne le porte jamais."
+  ],
+  "attendu": "Pour survivre, ne le porte jamais.",
+  "obligatoires": [
+   "survivre",
+   "porte",
+   "jamais"
+  ]
+ },
+ "n7": {
+  "texte": [
+   "Jamais. Même une seconde.",
+   "Jamais... Même une seconde."
+  ],
+  "attendu": "Jamais. Même une seconde.",
+  "obligatoires": [
+   "jamais",
+   "meme",
+   "seconde"
+  ]
+ },
+ "n8": {
+  "texte": [
+   "Puis des mots apparaissent. Dans ta tête.",
+   "Puis des mots apparaissent... Dans ta tête."
+  ],
+  "attendu": "Puis des mots apparaissent dans ta tête.",
+  "obligatoires": [
+   "mots",
+   "apparaissent",
+   "tete"
+  ]
+ },
+ "n9": {
+  "texte": [
+   "La vitre... est en train de fondre. Elle devait être changée hier.",
+   "La vitre est en train de fondre... Elle devait être changée hier."
+  ],
+  "attendu": "La vitre est en train de fondre. Elle devait être changée hier.",
+  "obligatoires": [
+   "vitre",
+   "fondre",
+   "changee",
+   "hier"
+  ]
+ },
+ "n10": {
+  "texte": [
+   "Ta main se lève toute seule.",
+   "Ta main... se lève toute seule."
+  ],
+  "attendu": "Ta main se lève toute seule.",
+  "obligatoires": [
+   "main",
+   "leve",
+   "seule"
+  ]
+ },
+ "n11": {
+  "texte": [
+   "Trois... deux...",
+   "Trois... Deux..."
+  ],
+  "attendu": "3, 2...",
+  "obligatoires": [
+   "3",
+   "2"
+  ]
+ },
+ "n12": {
+  "texte": [
+   "La lumière s'éteint. La vitrine est vide.",
+   "La lumière s'éteint... Et la vitrine est vide."
+  ],
+  "attendu": "La lumière s'éteint. La vitrine est vide.",
+  "obligatoires": [
+   "lumiere",
+   "eteint",
+   "vitrine",
+   "vide"
+  ]
+ },
+ "n13": {
+  "texte": [
+   "Le masque est sur le visage... du gardien d'avant.",
+   "Le masque est sur le visage du gardien d'avant."
+  ],
+  "attendu": "Le masque est sur le visage du gardien d'avant.",
+  "obligatoires": [
+   "masque",
+   "visage",
+   "gardien",
+   "avant"
+  ]
+ },
+ "n14": {
+  "texte": [
+   "Et toi ? Tu le mets une seconde... ou tu cours ?",
+   "Et toi ? Tu le mets une seconde, ou tu cours ?"
+  ],
+  "attendu": "Et toi ? Tu le mets une seconde ou tu cours ?",
+  "obligatoires": [
+   "toi",
+   "mets",
+   "seconde",
+   "cours"
+  ],
+  "question": true
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour... 12. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 12. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 12. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "n1",
+   "n2"
+  ],
+  [
+   "n3"
+  ],
+  [
+   "n4"
+  ],
+  [
+   "n5"
+  ],
+  [
+   "n6",
+   "n7"
+  ],
+  [
+   "n8"
+  ],
+  [
+   "n9"
+  ],
+  [
+   "n10",
+   "n11"
+  ],
+  [
+   "n12"
+  ],
+  [
+   "n13"
+  ],
+  [
+   "n14"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

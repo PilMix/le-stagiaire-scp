@@ -1,0 +1,262 @@
+{
+ "l1": {
+  "texte": [
+   "Day 12. The roulette picks my {SCP}.",
+   "Day 12... The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 12. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "{SCP} thirty-five. The Possessive Mask.",
+   "{SCP} thirty-five... The Possessive Mask."
+  ],
+  "attendu": "SCP-35. The Possessive Mask.",
+  "obligatoires": [
+   "possessive",
+   "mask"
+  ]
+ },
+ "n1": {
+  "texte": [
+   "You wake up.",
+   "You... wake up."
+  ],
+  "attendu": "You wake up.",
+  "obligatoires": [
+   "wake"
+  ]
+ },
+ "n2": {
+  "texte": [
+   "New job. Night guard. Wing thirty-five.",
+   "New job... Night guard. Wing thirty-five."
+  ],
+  "attendu": "New job. Night guard. Wing 35.",
+  "obligatoires": [
+   "job",
+   "night",
+   "guard",
+   "wing"
+  ]
+ },
+ "n3": {
+  "texte": [
+   "Behind the glass, a white mask. Class Keter. It's smiling.",
+   "Behind the glass... a white mask. Class Keter. It's smiling."
+  ],
+  "attendu": "Behind the glass, a white mask. Class Keter. It's smiling.",
+  "obligatoires": [
+   "behind",
+   "glass",
+   "white",
+   "mask",
+   "smiling"
+  ]
+ },
+ "n4": {
+  "texte": [
+   "Your flashlight flickers. Someone says your name.",
+   "Your flashlight flickers... Someone says your name."
+  ],
+  "attendu": "Your flashlight flickers. Someone says your name.",
+  "obligatoires": [
+   "flashlight",
+   "flickers",
+   "someone",
+   "name"
+  ]
+ },
+ "n5": {
+  "texte": [
+   "The mask is crying. A black liquid. Everything it touches... melts.",
+   "The mask is crying... A black liquid. Everything it touches melts."
+  ],
+  "attendu": "The mask is crying. A black liquid. Everything it touches melts.",
+  "obligatoires": [
+   "mask",
+   "crying",
+   "liquid",
+   "black",
+   "touches",
+   "melts"
+  ]
+ },
+ "n6": {
+  "texte": [
+   "To survive: never wear it.",
+   "To survive... never wear it."
+  ],
+  "attendu": "To survive, never wear it.",
+  "obligatoires": [
+   "survive",
+   "never",
+   "wear"
+  ]
+ },
+ "n7": {
+  "texte": [
+   "Never. Not even for one second.",
+   "Never... Not even for one second."
+  ],
+  "attendu": "Never. Not even for one second.",
+  "obligatoires": [
+   "never",
+   "even",
+   "second"
+  ]
+ },
+ "n8": {
+  "texte": [
+   "Then words appear. Inside your head.",
+   "Then words appear... Inside your head."
+  ],
+  "attendu": "Then words appear inside your head.",
+  "obligatoires": [
+   "words",
+   "appear",
+   "head"
+  ]
+ },
+ "n9": {
+  "texte": [
+   "The glass... is melting. It should have been replaced yesterday.",
+   "The glass is melting... It should have been replaced yesterday."
+  ],
+  "attendu": "The glass is melting. It should have been replaced yesterday.",
+  "obligatoires": [
+   "glass",
+   "melting",
+   "replaced",
+   "yesterday"
+  ]
+ },
+ "n10": {
+  "texte": [
+   "Your hand rises on its own.",
+   "Your hand... rises on its own."
+  ],
+  "attendu": "Your hand rises on its own.",
+  "obligatoires": [
+   "hand",
+   "rises",
+   "own"
+  ]
+ },
+ "n11": {
+  "texte": [
+   "Three... two...",
+   "Three... Two..."
+  ],
+  "attendu": "Three, two...",
+  "obligatoires": [
+   "three",
+   "two"
+  ]
+ },
+ "n12": {
+  "texte": [
+   "The lights go out. The case is empty.",
+   "The lights go out... The case is empty."
+  ],
+  "attendu": "The lights go out. The case is empty.",
+  "obligatoires": [
+   "lights",
+   "out",
+   "case",
+   "empty"
+  ]
+ },
+ "n13": {
+  "texte": [
+   "The mask is on the face... of the last guard.",
+   "The mask is on the face of the last guard."
+  ],
+  "attendu": "The mask is on the face of the last guard.",
+  "obligatoires": [
+   "mask",
+   "face",
+   "last",
+   "guard"
+  ]
+ },
+ "n14": {
+  "texte": [
+   "And you? Wear it for one second... or run?",
+   "And you? Wear it for one second, or run?"
+  ],
+  "attendu": "And you? Wear it for one second or run?",
+  "obligatoires": [
+   "you",
+   "wear",
+   "second",
+   "run"
+  ],
+  "question": true
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 12. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 12... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 12. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "n1",
+   "n2"
+  ],
+  [
+   "n3"
+  ],
+  [
+   "n4"
+  ],
+  [
+   "n5"
+  ],
+  [
+   "n6",
+   "n7"
+  ],
+  [
+   "n8"
+  ],
+  [
+   "n9"
+  ],
+  [
+   "n10",
+   "n11"
+  ],
+  [
+   "n12"
+  ],
+  [
+   "n13"
+  ],
+  [
+   "n14"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
