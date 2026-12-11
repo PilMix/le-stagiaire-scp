@@ -67,15 +67,30 @@ class RouletteV2(RoulettePresque):
         c.set_source_rgba(*WALL2); c.rectangle(-700, 440, 2480, 1080); c.fill()
         c.set_source_rgba(.05, .06, .08, 1); c.rectangle(-700, 1480, 2480, 900); c.fill()
         base = int(math.floor(p))
+        cases = []
         for i in range(max(0, base - 3), min(self.N, base + 4) + 1):
-            nom, cl, fn = self.cellule_v2(i); cx = 540 + (i - p)*_sl.CW
-            sel = i == self.N
+            d = abs(i - p); cases.append((d, i))
+        for d, i in sorted(cases, reverse=True):          # profondeur : les plus loin d'abord, la case visee devant
+            nom, cl, fn = self.cellule_v2(i); sel = i == self.N
+            cx = 540 + (i - p)*_sl.CW*0.84                 # les voisines se rangent un peu derriere
+            sc = 1 - 0.14*min(d, 2.0)                      # et reculent
+            c.save(); c.translate(cx, 970); c.scale(sc, sc); c.translate(-cx, -970)
+            if d < 1:                                      # ombre portee : la case visee « sort » du mur
+                c.set_source_rgba(0, 0, 0, .55*(1 - d)); rrect(c, cx - _sl.CW/2 + 24, 494, _sl.CW, 1000, 20); c.fill()
             if sel and not stop:          # le SCP tire reste une silhouette mystere tant que la roulette tourne
                 _cellule(c, cx, "SCP-???", cl, 0.0, None)
             else:
                 _cellule(c, cx, nom, cl, lit if sel else .75, fn)
-            if not (sel and stop) and i != round(p):
-                c.set_source_rgba(0, 0, 0, .45); c.rectangle(cx - _sl.CW/2, 440, _sl.CW, 1060); c.fill()
+            nuit = .62*min(d, 1.4)/1.4
+            if sel and stop: nuit = 0
+            if nuit > .01: c.set_source_rgba(.01, .015, .03, nuit); c.rectangle(cx - _sl.CW/2 - 2, 440, _sl.CW + 4, 1060); c.fill()
+            if d < .5:                                     # coins lumineux autour de la case visee
+                a = 1 - 2*d; col_ = GRN if (not sel and i == self.N - 1 and t >= P) else (RED if sel and stop else YEL)
+                c.set_source_rgba(col_[0], col_[1], col_[2], .9*a); c.set_line_width(12)
+                x0, x1, y0, y1, L_ = cx - _sl.CW/2 - 16, cx + _sl.CW/2 + 16, 440, 1490, 70
+                for (x, y, dx, dy) in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
+                    c.move_to(x, y + dy*L_); c.line_to(x, y); c.line_to(x + dx*L_, y); c.stroke()
+            c.restore()
         if stop:
             g = cairo.LinearGradient(0, 440, 0, 1400)
             g.add_color_stop_rgba(0, 1, .97, .85, .30*lit); g.add_color_stop_rgba(1, 1, .97, .85, 0)
