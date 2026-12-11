@@ -37,10 +37,11 @@ def dessiner(c, x, y, s=1.0, pose='neutre', expr='neutre', regard=(0, 0), t=0.0,
         c.save(); c.translate(x + tr, y); c.scale(s, s)
         hip = (0, -300 + P['bas'])
         # jambes (pantalon + chaussure)
-        for (a1, a2) in (P['jg'], P['jd']):
-            kx, ky = _pt(*hip, a1, 150); fx, fy = _pt(kx, ky, a1 + a2, 145)
-            c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(62); k(PANT)
-            c.move_to(*hip); c.line_to(kx, ky); c.line_to(fx, fy); c.stroke()
+        for (a1, a2), dx in ((P['jg'], -50), (P['jd'], 50)):      # deux hanches ecartees : les jambes ne se confondent jamais
+            hx = (hip[0] + dx, hip[1])
+            kx, ky = _pt(*hx, a1, 150); fx, fy = _pt(kx, ky, a1 + a2, 145)
+            c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(58); k(PANT)
+            c.move_to(*hx); c.line_to(kx, ky); c.line_to(fx, fy); c.stroke()
             k(SHOE); c.save(); c.translate(fx, fy); c.rotate(a1 + a2); rrect(c, -34, -10, 96, 44, 18); c.fill(); c.restore()
         # torse : pivot aux hanches
         c.save(); c.translate(*hip); c.rotate(P['torse'])
