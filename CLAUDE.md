@@ -46,11 +46,16 @@ Sur le PC de l'utilisateur (Claude Code), suivre **`LOCAL.md`** : Playwright MCP
 ## Style v2 des épisodes (décision de l'utilisateur, 11/12/2026 — prime sur la skill et sur `demo.py`)
 À appliquer à **tout nouvel épisode** à partir du 11/12/2026 (les anciens scripts ne changent pas). Les voix restent celles
 d'aujourd'hui (Chatterbox) jusqu'au passage sur le PC de l'utilisateur ; la durée reste **≥ 61 s** (cible 65–75 s).
+Les épisodes gardent **voix, musique et bruitages** comme avant (les aperçus du 11/12 étaient muets uniquement parce que
+le PC n'avait pas les outils son : ce n'est pas une règle).
 Tout est dans `outils/style_v2.py` (lire sa docstring), `outils/stagiaire_v2.py` et `outils/scp/v2.py` :
 `from style_v2 import *` après `assets` / `commun`, `import stagiaire_v2 as S2`, `from scp import v2 as SV2`.
 - **Roulette** : `RouletteV2` à la place de `RoulettePresque` (mêmes paramètres + `ligne=` phrase d'accroche 2 temps sous le titre,
   ex. « UN SCP S'EST ÉCHAPPÉ. » puis « VOYONS LEQUEL… »). Bande d'origine, 3 cellules visibles, vrais SCP dessinés, case sûre =
   petit café sans texte, « PRESQUE… » sous le titre, révélation (numéro + surnom) **en haut**, avant ~4,5 s.
+  **Profondeur** (validée par l'utilisateur) : la case visée passe devant (taille normale, ombre portée, coins lumineux jaunes,
+  verts sur le café, rouges à la révélation), les voisines reculent (−14 % par case) et s'assombrissent. **Roulette sans fin** :
+  la bande continue à droite après le SCP tiré. Les deux sont déjà dans `RouletteV2` : ne pas les retirer.
 - **Sous-titres** : `SousTitresV2` à la place de `SousTitres` (même `ajouter` / `sous_titres_auto`) : une ligne de 1 à 3 mots
   à y = 1420, mot-clé en **rouge** (un seul par morceau). `sous_titre(c, "TEXTE", ("MOT",))` pour un texte sans voix.
 - **Stagiaire** : uniquement `S2.dessiner(c, x, y_pieds, echelle, pose, expr, regard, t, rim=, sueur=, tremble=, lampe=)`
