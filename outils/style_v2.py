@@ -68,7 +68,7 @@ class RouletteV2(RoulettePresque):
         c.set_source_rgba(.05, .06, .08, 1); c.rectangle(-700, 1480, 2480, 900); c.fill()
         base = int(math.floor(p))
         cases = []
-        for i in range(max(0, base - 3), min(self.N, base + 4) + 1):
+        for i in range(max(0, base - 3), base + 5):          # la bande continue apres le SCP (roulette sans fin)
             d = abs(i - p); cases.append((d, i))
         for d, i in sorted(cases, reverse=True):          # profondeur : les plus loin d'abord, la case visee devant
             nom, cl, fn = self.cellule_v2(i); sel = i == self.N
