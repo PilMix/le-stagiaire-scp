@@ -1,0 +1,297 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 13. La roulette choisit mon {SCP}.",
+   "Jour... 13. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 13. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Le {SCP} soixante. Le Squelette en feu.",
+   "Le {SCP} soixante... Le Squelette en feu."
+  ],
+  "attendu": "Le SCP-60. Le squelette en feu.",
+  "obligatoires": [
+   "squelette",
+   "feu"
+  ]
+ },
+ "n1": {
+  "texte": [
+   "Tu te réveilles.",
+   "Tu te... réveilles."
+  ],
+  "attendu": "Tu te réveilles.",
+  "obligatoires": [
+   "reveilles"
+  ]
+ },
+ "n2": {
+  "texte": [
+   "Nouveau poste. Jardinier de nuit. Serre soixante.",
+   "Nouveau poste... Jardinier de nuit. Serre soixante."
+  ],
+  "attendu": "Nouveau poste. Jardinier de nuit. Serre 60.",
+  "obligatoires": [
+   "poste",
+   "jardinier",
+   "nuit",
+   "serre"
+  ]
+ },
+ "n3": {
+  "texte": [
+   "Dix-sept chênes blancs. Sous verre.",
+   "Dix-sept chênes blancs... Sous verre."
+  ],
+  "attendu": "17 chênes blancs. Sous verre.",
+  "obligatoires": [
+   "blancs",
+   "verre"
+  ]
+ },
+ "n4": {
+  "texte": [
+   "Ta mission : les arroser. Deux fois par nuit.",
+   "Ta mission... les arroser. Deux fois par nuit."
+  ],
+  "attendu": "Ta mission, les arroser deux fois par nuit.",
+  "obligatoires": [
+   "mission",
+   "arroser",
+   "nuit"
+  ]
+ },
+ "n5": {
+  "texte": [
+   "Ta lampe éclaire une branche. Noire. Brûlée.",
+   "Ta lampe éclaire une branche... Noire. Brûlée."
+  ],
+  "attendu": "Ta lampe éclaire une branche. Noire. Brûlée.",
+  "obligatoires": [
+   "lampe",
+   "branche",
+   "noire",
+   "brulee"
+  ]
+ },
+ "n6": {
+  "texte": [
+   "Pour survivre : aucune flamme. Jamais.",
+   "Pour survivre... aucune flamme. Jamais."
+  ],
+  "attendu": "Pour survivre, aucune flamme. Jamais.",
+  "obligatoires": [
+   "survivre",
+   "flamme",
+   "jamais"
+  ]
+ },
+ "n7": {
+  "texte": [
+   "Pas une allumette. Pas un briquet. À cinq kilomètres.",
+   "Pas une allumette... Pas un briquet. À cinq kilomètres."
+  ],
+  "attendu": "Pas une allumette, pas un briquet, à 5 km.",
+  "obligatoires": [
+   "allumette",
+   "briquet"
+  ]
+ },
+ "n8": {
+  "texte": [
+   "Une seule brindille brûlée... et il revient.",
+   "Une seule brindille brûlée. Et il revient."
+  ],
+  "attendu": "Une seule brindille brûlée et il revient.",
+  "obligatoires": [
+   "brindille",
+   "revient"
+  ]
+ },
+ "n9": {
+  "texte": [
+   "Un squelette. Plus grand qu'une porte. En flammes blanches.",
+   "Un squelette... Plus grand qu'une porte. En flammes blanches."
+  ],
+  "attendu": "Un squelette. Plus grand qu'une porte. En flammes blanches.",
+  "obligatoires": [
+   "squelette",
+   "porte",
+   "flammes",
+   "blanches"
+  ]
+ },
+ "n10": {
+  "texte": [
+   "Il court plus vite qu'une voiture.",
+   "Il court... plus vite qu'une voiture."
+  ],
+  "attendu": "Il court plus vite qu'une voiture.",
+  "obligatoires": [
+   "court",
+   "vite",
+   "voiture"
+  ]
+ },
+ "n11": {
+  "texte": [
+   "Soudain... le courant saute. Noir total.",
+   "Soudain, le courant saute... Noir total."
+  ],
+  "attendu": "Soudain, le courant saute. Noir total.",
+  "obligatoires": [
+   "courant",
+   "saute",
+   "noir"
+  ]
+ },
+ "n12": {
+  "texte": [
+   "Dans ta poche... un briquet. Celui du stagiaire d'avant.",
+   "Dans ta poche, un briquet... Celui du stagiaire d'avant."
+  ],
+  "attendu": "Dans ta poche, un briquet. Celui du stagiaire d'avant.",
+  "obligatoires": [
+   "poche",
+   "briquet",
+   "stagiaire",
+   "avant"
+  ]
+ },
+ "n13": {
+  "texte": [
+   "Derrière toi... quelque chose craque.",
+   "Derrière toi, quelque chose... craque."
+  ],
+  "attendu": "Derrière toi, quelque chose craque.",
+  "obligatoires": [
+   "derriere",
+   "craque"
+  ]
+ },
+ "n14": {
+  "texte": [
+   "Trois... deux...",
+   "Trois... Deux..."
+  ],
+  "attendu": "3, 2...",
+  "obligatoires": [
+   "3",
+   "2"
+  ]
+ },
+ "n15": {
+  "texte": [
+   "Une lumière blanche. Ce n'est pas ta lampe.",
+   "Une lumière blanche... Ce n'est pas ta lampe."
+  ],
+  "attendu": "Une lumière blanche. Ce n'est pas ta lampe.",
+  "obligatoires": [
+   "lumiere",
+   "blanche",
+   "lampe"
+  ]
+ },
+ "n16": {
+  "texte": [
+   "Pour l'éteindre : cinq cents litres d'eau. Ton arrosoir... en fait dix.",
+   "Pour l'éteindre, cinq cents litres d'eau... Ton arrosoir en fait dix."
+  ],
+  "attendu": "Pour l'éteindre, 500 litres d'eau. Ton arrosoir en fait 10.",
+  "obligatoires": [
+   "eteindre",
+   "litres",
+   "eau",
+   "arrosoir"
+  ]
+ },
+ "n17": {
+  "texte": [
+   "Et toi ? Tu allumes le briquet... ou tu restes dans le noir ?",
+   "Et toi ? Tu allumes le briquet, ou tu restes dans le noir ?"
+  ],
+  "attendu": "Et toi ? Tu allumes le briquet ou tu restes dans le noir ?",
+  "obligatoires": [
+   "toi",
+   "allumes",
+   "briquet",
+   "restes",
+   "noir"
+  ],
+  "question": true
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour... 13. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 13. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 13. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "n1",
+   "n2"
+  ],
+  [
+   "n3"
+  ],
+  [
+   "n4"
+  ],
+  [
+   "n5"
+  ],
+  [
+   "n6",
+   "n7"
+  ],
+  [
+   "n8"
+  ],
+  [
+   "n9",
+   "n10"
+  ],
+  [
+   "n11"
+  ],
+  [
+   "n12"
+  ],
+  [
+   "n13",
+   "n14"
+  ],
+  [
+   "n15"
+  ],
+  [
+   "n16"
+  ],
+  [
+   "n17"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
