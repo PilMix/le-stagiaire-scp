@@ -1,17 +1,13 @@
 #!/bin/bash
-# Appele par cron sur le PC (voir LOCAL.md), une seule fois par jour a 21h (le PC s'eteint vers 22h).
+# Appele chaque jour a 21h par le Planificateur de taches Windows (wsl.exe), voir LOCAL.md. PC sous Windows + WSL2 (WSLg).
 # Usage : publier_local.sh soir                 -> publie, puis commentaires fr, puis commentaires en
 #         publier_local.sh publie | commentaires fr|en   (un seul passage, a la main)
-# cron n'a ni PATH complet ni acces a l'ecran : on les fournit ici.
-export PATH="$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
-export DISPLAY="${DISPLAY:-:0}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
-# autorisation d'acces a l'ecran (son nom change a chaque ouverture de session GNOME)
-[ -n "$XAUTHORITY" ] || XAUTHORITY="$(ls -t "$XDG_RUNTIME_DIR"/.mutter-Xwaylandauth.* 2>/dev/null | head -1)"
-export XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}"
-export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
+# Lance hors session interactive : on fournit le PATH (claude, node et npx sont dans ~/.local/bin) et l'ecran WSLg.
+export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
+export DISPLAY="${DISPLAY:-:0}" WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
 export DISABLE_AUTOUPDATER=1                        # une mise a jour en plein passage casse claude
 export SCP_DEPOT="git@github.com:PilMix/le-stagiaire-scp.git" SCP_VIDEOS_TMP="$HOME/.cache/scp-videos_depot"
-FIN="${SCP_FIN:-21:50}"                             # tout doit etre fini avant l'extinction du PC
+FIN="${SCP_FIN:-22:30}"                             # heure limite du passage du soir
 cd "$HOME/le-stagiaire-scp" || exit 1
 J="$HOME/le-stagiaire-scp-publication.log"
 mkdir -p "$HOME/.cache"; exec 9>"$HOME/.cache/scp-publication.lock"
