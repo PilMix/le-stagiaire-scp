@@ -7,16 +7,29 @@ Entree JSON (repliques.json) :
   {"blocs": [["h1", "l1", "m1"], ["m2", "m3"]],          # optionnel : sinon blocs de ~5 repliques dans l'ordre
    "l1": {"texte": "...{SCP}...", "attendu": "...", "obligatoires": [...], "question": false}, ...}
   - "texte" peut etre une liste de variantes (essayees a tour de role d'une prise a l'autre).
-Usage : SCP_LANGUE=fr|en SCP_MOTEUR=pocket|chatterbox python3 voix.py repliques.json DOSSIER_SORTIE
+  - « p1 » (« Ah non, presque ») et toute replique avec "calme": true : avec Qwen, ton decu (reference refs/qwen_xx_decu.wav)
+    et une prise ou Whisper entend un « ! » est penalisee (elle sonnait enjouee). SCP_EMOTION ne sert qu'a Chatterbox.
+Usage : SCP_LANGUE=fr|en [SCP_MOTEUR=qwen|chatterbox|pocket] [SCP_DEVICE=cpu|cuda] python3 voix.py repliques.json DOSSIER_SORTIE
 Sortie : DOSSIER/<cle>.wav pour chaque replique + resume JSON (duree, ce que Whisper entend, fidelite).
 """
-import sys, os, re, json, difflib, unicodedata, subprocess, tempfile
-import numpy as np, soundfile as sf, pyworld as pw, sherpa_onnx
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sys, os, re, json, difflib, unicodedata, subprocess, tempfile, importlib.util
 
 MODELES = os.environ.get("SCP_MODELES", "/home/claude/modeles")   # rempli par installer.sh
 LANGUE = os.environ.get("SCP_LANGUE", "fr")       # fr (Le Stagiaire SCP), en (The SCP Intern), es (El Becario SCP)
-MOTEUR = os.environ.get("SCP_MOTEUR", "chatterbox")   # chatterbox (valide le 01/12/2026) ou pocket (secours, plus rapide)
+# qwen (valide le 13/12/2026) ; chatterbox (ancienne voix, secours automatique) ; pocket (secours, plus rapide)
+MOTEUR = os.environ.get("SCP_MOTEUR", "qwen")
+QWEN_MODELE = f"{MODELES}/qwen3-tts/Qwen3-TTS-12Hz-1.7B-Base"
+if MOTEUR == "qwen":
+    # Qwen exige transformers 4.57 et Chatterbox 5.2 : installer_cloud.sh met Qwen et ses bibliotheques a part (SCP_QWEN_LIBS)
+    QWEN_LIBS = os.environ.get("SCP_QWEN_LIBS", "/home/claude/qwen-libs")
+    if os.path.isdir(QWEN_LIBS): sys.path.insert(0, QWEN_LIBS)
+    if importlib.util.find_spec("qwen_tts") is None or not os.path.exists(f"{QWEN_MODELE}/model.safetensors"):
+        if os.path.isdir(QWEN_LIBS): sys.path.remove(QWEN_LIBS)
+        print("ATTENTION : Qwen3-TTS indisponible (bibliotheques ou modele absents) -> voix de SECOURS Chatterbox. "
+              "Mettre alors le credit Chatterbox dans les legendes et prevenir l'utilisateur.", file=sys.stderr)
+        MOTEUR = "chatterbox"
+import numpy as np, soundfile as sf, pyworld as pw, sherpa_onnx
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # voix validees : fr = CML-TTS 1770 (CC BY 4.0) ; en = voice-donations 30c5 (kyutai/tts-voices, CC0)
 REF = os.environ.get("SCP_REF", f"{MODELES}/refs/" + {"fr": "voix_stagiaire.wav", "en": "voix_intern.wav", "es": "voix_becario.wav"}[LANGUE])
 ASR = f"{MODELES}/whisper-small/"
@@ -78,7 +91,33 @@ class Turbo:
             w = self.m.generate(texte, temperature=0.8)
         return w.squeeze().cpu().numpy()
 
-moteur = Pocket() if MOTEUR == "pocket" else Turbo() if MOTEUR == "turbo" else Chatterbox()
+class Qwen:
+    """Qwen3-TTS-12Hz-1.7B-Base (Alibaba Qwen, Apache 2.0), voix choisies par l'utilisateur le 13/12/2026 : FR = « E »,
+    EN = « C », concues avec Qwen3-TTS VoiceDesign. Clonage de refs/qwen_xx.wav (+ sa transcription exacte .txt) ;
+    refs/qwen_xx_decu.wav = la meme voix sur un ton decu (pour « Ah non, presque »). CPU (float32) ou GPU (SCP_DEVICE=cuda, bf16)."""
+    def __init__(self):
+        import torch
+        from qwen_tts import Qwen3TTSModel
+        gpu = os.environ.get("SCP_DEVICE", "cpu") == "cuda"
+        if not gpu: torch.set_num_threads(os.cpu_count() or 2)
+        self.m = Qwen3TTSModel.from_pretrained(QWEN_MODELE, device_map="cuda:0" if gpu else "cpu",
+                                               dtype=torch.bfloat16 if gpu else torch.float32,
+                                               **({"attn_implementation": "sdpa"} if gpu else {}))
+        def prompt(w): return self.m.create_voice_clone_prompt(ref_audio=w, ref_text=open(w[:-4] + ".txt").read().strip())
+        r = os.environ.get("SCP_REF_QWEN", f"{MODELES}/refs/qwen_{LANGUE}")
+        self.p = prompt(r + ".wav")
+        self.pd = prompt(r + "_decu.wav") if os.path.exists(r + "_decu.wav") else self.p
+        self.lang = {"fr": "French", "en": "English", "es": "Spanish"}[LANGUE]
+        self.sr = 24000
+    def dire(self, texte, decu=False):
+        import torch
+        with torch.inference_mode():
+            w, sr = self.m.generate_voice_clone(text=texte, language=self.lang, voice_clone_prompt=self.pd if decu else self.p)
+        assert sr == self.sr, sr
+        return np.asarray(w[0], dtype=np.float32)
+
+moteur = (Qwen() if MOTEUR == "qwen" else Pocket() if MOTEUR == "pocket" else Turbo() if MOTEUR == "turbo"
+          else Chatterbox())
 SR = moteur.sr
 
 # ------------------------------------------------------------------ outils
@@ -101,6 +140,9 @@ def transcrire(a):
 def fidelite(hyp, spec):
     r = difflib.SequenceMatcher(None, norm(hyp), norm(spec["attendu"])).ratio()
     manquants = [m for m in spec.get("obligatoires", []) if norm(m) not in norm(hyp)]
+    # « quel SCP » : la voix Qwen FR avale parfois le « quel » (Whisper entend « qu'à l'SCP ») -> prise refaite
+    if LANGUE == "fr" and re.search(r"\bquel\s+SCP", spec["attendu"], re.I) and not re.search(r"\bquel", hyp, re.I):
+        manquants.append("quel")
     return r - 0.2*len(manquants)
 
 def trim(a, thr=0.02, pad=0.06):
@@ -200,12 +242,15 @@ def bloc(cles, specs):
             v = specs[k]["texte"]; v = v if isinstance(v, list) else [v]
             textes.append(prononcer(v[p % len(v)], p))
         amorce = {"fr": "Bon. ", "en": "Okay. ", "es": "Bueno. "}[LANGUE]
-        a = couper_amorce(trim(moteur.dire(amorce + " ".join(textes))))
+        decu = MOTEUR == "qwen" and all(specs[k].get("calme", k == "p1") for k in cles)
+        a = couper_amorce(trim(moteur.dire(amorce + " ".join(textes), decu=True) if decu
+                               else moteur.dire(amorce + " ".join(textes))))
         decoupe = decouper(a, [specs[k] for k in cles])
         if decoupe is None:
             print(f"  bloc {cles[0]}… prise {p+1} : pauses introuvables", file=sys.stderr); continue
         res = []
         for k, (m, h, r) in zip(cles, decoupe):
+            if decu and "!" in h: r -= 0.3        # Whisper entend un « ! » : la prise sonne enjouee, pas decue
             m = resserrer(m, vitesse=VITESSE); m = m/np.abs(m).max()*0.9
             res.append((k, m, h, r))
         pire = min(r[3] for r in res)

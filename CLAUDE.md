@@ -14,7 +14,8 @@ publication) est dans la skill **stagiaire-scp-charte** : la lire avant toute ac
   (`liste`, `recuperer DOSSIER`, `envoyer FICHIERS`, `retirer NOMS`) : un seul commit réécrit, le dépôt ne grossit pas.
   Retirer une vidéo dès qu'elle est programmée sur les 3 plateformes. Ne jamais mettre de MP4 sur `main`.
 - `outils/` — scripts (scp_lib, assets, scp_son, voix, sifflantes, episodes/, scp/, demo.py = modèle d'épisode).
-- `modeles/` — Chatterbox découpé en morceaux de 60 Mo + voix de référence. `polices/` — polices des vidéos.
+- `modeles/` — Chatterbox découpé en morceaux de 60 Mo (voix de secours) + voix de référence (`refs/qwen_*` = voix actuelles).
+  Le modèle Qwen3-TTS est téléchargé depuis Hugging Face par `installer_cloud.sh`. `polices/` — polices des vidéos.
 - `installer_cloud.sh` — installe tout depuis ce dépôt (`bash installer_cloud.sh`), sans le PC.
 
 ## Publication locale
@@ -33,6 +34,18 @@ Sur le PC de l'utilisateur (Claude Code), suivre **`LOCAL.md`** : Playwright MCP
 - C'est géré par `outils/voix.py` (`prononcer()`) : écrire « Keter » / « Kéter » et `{SCP}` normalement dans les répliques,
   ne pas mettre de graphie phonétique à la main. Les sous-titres à l'écran gardent « KETER » et « SCP ».
 
+## Voix (décision de l'utilisateur, 13/12/2026 — prime sur la skill)
+- **Qwen3-TTS** (Alibaba Qwen, Apache 2.0) remplace Chatterbox : FR = voix « E », EN = voix « C », choisies à l'écoute par
+  l'utilisateur (références `modeles/refs/qwen_fr.wav` / `qwen_en.wav`, conçues avec Qwen3-TTS VoiceDesign). C'est le moteur
+  par défaut de `outils/voix.py` : même usage qu'avant (`SCP_LANGUE=fr|en python3 voix.py repliques.json DOSSIER`), sur CPU.
+- « Ah non, presque » (`p1`) : `voix.py` prend tout seul le ton déçu (référence `qwen_xx_decu.wav`) et refait les prises où
+  Whisper entend un « ! » (l'utilisateur les trouvait enjouées). `SCP_EMOTION` ne sert plus (Chatterbox seulement).
+  Dans `f1`, `voix.py` exige aussi qu'on entende « quel » dans « quel SCP » (la voix FR l'avale parfois).
+- Crédit dans les légendes (remplace la phrase « Voix : Chatterbox… » de la skill) :
+  FR « Voix : Qwen3-TTS (Alibaba Qwen, Apache 2.0). » — EN « Voice: Qwen3-TTS (Alibaba Qwen, Apache 2.0). »
+- **Secours** : si `voix.py` affiche « voix de SECOURS Chatterbox » (Qwen pas installé), l'épisode garde l'ancienne voix :
+  mettre alors l'ancien crédit Chatterbox et le signaler à l'utilisateur dans le message de fin.
+
 ## Durée et amélioration continue (décisions de l'utilisateur, 05/12/2026 — priment sur la skill)
 - **Toute vidéo dure au moins 61 s, FR comme EN, sans exception** (monétisation TikTok > 1 min). Le « test de durée »
   de la skill (jours pairs 45–50 s) est **arrêté** ; cible 65–75 s. Vérifier avec `ffprobe` avant de déposer.
@@ -44,8 +57,8 @@ Sur le PC de l'utilisateur (Claude Code), suivre **`LOCAL.md`** : Playwright MCP
   puis envoyer le bilan de 5 lignes à l'utilisateur.
 
 ## Style v2 des épisodes (décision de l'utilisateur, 11/12/2026 — prime sur la skill et sur `demo.py`)
-À appliquer à **tout nouvel épisode** à partir du 11/12/2026 (les anciens scripts ne changent pas). Les voix restent celles
-d'aujourd'hui (Chatterbox) jusqu'au passage sur le PC de l'utilisateur ; la durée reste **≥ 61 s** (cible 65–75 s).
+À appliquer à **tout nouvel épisode** à partir du 11/12/2026 (les anciens scripts ne changent pas). Les voix sont celles de la
+section « Voix » ci-dessous ; la durée reste **≥ 61 s** (cible 65–75 s).
 Les épisodes gardent **voix, musique et bruitages** comme avant (les aperçus du 11/12 étaient muets uniquement parce que
 le PC n'avait pas les outils son : ce n'est pas une règle).
 Tout est dans `outils/style_v2.py` (lire sa docstring), `outils/stagiaire_v2.py` et `outils/scp/v2.py` :
