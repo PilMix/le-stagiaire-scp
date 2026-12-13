@@ -1,0 +1,330 @@
+{
+ "l1": {
+  "texte": [
+   "Jour 14. La roulette choisit mon {SCP}.",
+   "Jour... 14. La roulette choisit mon {SCP}."
+  ],
+  "attendu": "Jour 14. La roulette choisit mon SCP.",
+  "obligatoires": [
+   "jour",
+   "roulette",
+   "choisit"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "Le {SCP} neuf cent trente-neuf. Aux mille voix.",
+   "Le {SCP} neuf cent trente-neuf... Aux mille voix."
+  ],
+  "attendu": "Le SCP-939. Aux 1000 voix.",
+  "obligatoires": [
+   "939"
+  ]
+ },
+ "n1": {
+  "texte": [
+   "Tu te réveilles.",
+   "Tu te... réveilles."
+  ],
+  "attendu": "Tu te réveilles.",
+  "obligatoires": [
+   "reveilles"
+  ]
+ },
+ "n2": {
+  "texte": [
+   "Nouveau poste. Nettoyage de cellules. Zone bio quatorze.",
+   "Nouveau poste... Nettoyage de cellules. Zone bio quatorze."
+  ],
+  "attendu": "Nouveau poste. Nettoyage de cellules. Zone bio 14.",
+  "obligatoires": [
+   "poste",
+   "nettoyage",
+   "cellules",
+   "zone"
+  ]
+ },
+ "n3": {
+  "texte": [
+   "Accès requis : niveau quatre. Ton badge : niveau zéro.",
+   "Accès requis... niveau quatre. Ton badge... niveau zéro."
+  ],
+  "attendu": "Accès requis, niveau 4. Ton badge, niveau 0.",
+  "obligatoires": [
+   "acces",
+   "requis",
+   "badge",
+   "niveau"
+  ]
+ },
+ "n4": {
+  "texte": [
+   "À ton poignet, deux bracelets. Ils écoutent ton cœur.",
+   "À ton poignet... deux bracelets. Ils écoutent ton cœur."
+  ],
+  "attendu": "À ton poignet, deux bracelets. Ils écoutent ton cœur.",
+  "obligatoires": [
+   "poignet",
+   "bracelets",
+   "ecoutent"
+  ]
+ },
+ "n5": {
+  "texte": [
+   "Ta lampe éclaire la cellule. Vide. La trappe est ouverte.",
+   "Ta lampe éclaire la cellule... Vide. La trappe est ouverte."
+  ],
+  "attendu": "Ta lampe éclaire la cellule. Vide. La trappe est ouverte.",
+  "obligatoires": [
+   "lampe",
+   "cellule",
+   "vide",
+   "trappe",
+   "ouverte"
+  ]
+ },
+ "n6": {
+  "texte": [
+   "Dans le noir... quelqu'un t'appelle. Par ton prénom.",
+   "Dans le noir, quelqu'un t'appelle... Par ton prénom."
+  ],
+  "attendu": "Dans le noir, quelqu'un t'appelle. Par ton prénom.",
+  "obligatoires": [
+   "noir",
+   "appelle",
+   "prenom"
+  ]
+ },
+ "n7": {
+  "texte": [
+   "Pour survivre : si les bracelets d'un collègue s'arrêtent...",
+   "Pour survivre... si les bracelets d'un collègue s'arrêtent..."
+  ],
+  "attendu": "Pour survivre, si les bracelets d'un collègue s'arrêtent.",
+  "obligatoires": [
+   "survivre",
+   "bracelets",
+   "collegue",
+   "arretent"
+  ]
+ },
+ "n8": {
+  "texte": [
+   "N'écoute plus jamais sa voix.",
+   "N'écoute plus jamais... sa voix."
+  ],
+  "attendu": "N'écoute plus jamais sa voix.",
+  "obligatoires": [
+   "ecoute",
+   "jamais",
+   "voix"
+  ]
+ },
+ "n9": {
+  "texte": [
+   "Ces choses imitent les voix. Celles de leurs victimes.",
+   "Ces choses imitent les voix... Celles de leurs victimes."
+  ],
+  "attendu": "Ces choses imitent les voix. Celles de leurs victimes.",
+  "obligatoires": [
+   "choses",
+   "imitent",
+   "voix",
+   "victimes"
+  ]
+ },
+ "n10": {
+  "texte": [
+   "Il n'a pas d'yeux. Deux mètres de haut. Des dents rouges qui brillent.",
+   "Il n'a pas d'yeux... Deux mètres de haut. Des dents rouges qui brillent."
+  ],
+  "attendu": "Il n'a pas d'yeux. 2 mètres de haut. Des dents rouges qui brillent.",
+  "obligatoires": [
+   "yeux",
+   "metres",
+   "dents",
+   "rouges",
+   "brillent"
+  ]
+ },
+ "n11": {
+  "texte": [
+   "Classe Kéter. Et ils chassent en groupe.",
+   "Classe Kéter... Et ils chassent en groupe."
+  ],
+  "attendu": "Classe Keter. Et ils chassent en groupe.",
+  "obligatoires": [
+   "chasse",
+   "groupe"
+  ]
+ },
+ "n12": {
+  "texte": [
+   "Ta collègue entre la première.",
+   "Ta collègue... entre la première."
+  ],
+  "attendu": "Ta collègue entre la première.",
+  "obligatoires": [
+   "collegue",
+   "entre",
+   "premiere"
+  ]
+ },
+ "n13": {
+  "texte": [
+   "Sur l'écran... ses bracelets s'arrêtent. Zéro.",
+   "Sur l'écran, ses bracelets s'arrêtent... Zéro."
+  ],
+  "attendu": "Sur l'écran, ses bracelets s'arrêtent. Zéro.",
+  "obligatoires": [
+   "ecran",
+   "bracelets",
+   "arretent",
+   "zero"
+  ]
+ },
+ "n14": {
+  "texte": [
+   "Puis, dans le talkie... sa voix.",
+   "Puis dans le talkie... sa voix."
+  ],
+  "attendu": "Puis dans le talkie, sa voix.",
+  "obligatoires": [
+   "talkie",
+   "voix"
+  ]
+ },
+ "n15": {
+  "texte": [
+   "Elle t'appelle. Encore. Plus près.",
+   "Elle t'appelle... Encore. Plus près."
+  ],
+  "attendu": "Elle t'appelle. Encore. Plus près.",
+  "obligatoires": [
+   "appelle",
+   "encore",
+   "pres"
+  ]
+ },
+ "n16": {
+  "texte": [
+   "Trois... deux...",
+   "Trois... Deux..."
+  ],
+  "attendu": "3, 2...",
+  "obligatoires": [
+   "3",
+   "2"
+  ]
+ },
+ "n17": {
+  "texte": [
+   "Dans la porte... ce n'est pas elle.",
+   "Dans la porte, ce n'est pas... elle."
+  ],
+  "attendu": "Dans la porte, ce n'est pas elle.",
+  "obligatoires": [
+   "porte",
+   "pas",
+   "elle"
+  ]
+ },
+ "n18": {
+  "texte": [
+   "Ton gobelet tombe. Clac. Et derrière la porte... le même bruit.",
+   "Ton gobelet tombe... Clac. Et derrière la porte, le même bruit."
+  ],
+  "attendu": "Ton gobelet tombe. Clac. Et derrière la porte, le même bruit.",
+  "obligatoires": [
+   "gobelet",
+   "tombe",
+   "derriere",
+   "porte",
+   "bruit"
+  ]
+ },
+ "n19": {
+  "texte": [
+   "Et toi ? Tu réponds... ou tu te tais ?",
+   "Et toi ? Tu réponds, ou tu te tais ?"
+  ],
+  "attendu": "Et toi ? Tu réponds ou tu te tais ?",
+  "obligatoires": [
+   "toi",
+   "reponds",
+   "tais"
+  ],
+  "question": true
+ },
+ "f1": {
+  "texte": [
+   "Bon... j'ai survécu au jour... 14. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire.",
+   "Bon. J'ai survécu au jour 14. Et toi, tu me mets quel {SCP} demain ? Dis-le en commentaire."
+  ],
+  "attendu": "Bon, j'ai survécu au jour 14. Et toi, tu me mets quel SCP demain ? Dis-le en commentaire.",
+  "obligatoires": [
+   "survecu",
+   "jour",
+   "demain",
+   "commentaire"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "n1",
+   "n2"
+  ],
+  [
+   "n3"
+  ],
+  [
+   "n4"
+  ],
+  [
+   "n5",
+   "n6"
+  ],
+  [
+   "n7",
+   "n8"
+  ],
+  [
+   "n9"
+  ],
+  [
+   "n10"
+  ],
+  [
+   "n11"
+  ],
+  [
+   "n12",
+   "n13"
+  ],
+  [
+   "n14",
+   "n15"
+  ],
+  [
+   "n16"
+  ],
+  [
+   "n17"
+  ],
+  [
+   "n18"
+  ],
+  [
+   "n19"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}

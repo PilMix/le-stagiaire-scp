@@ -1,0 +1,333 @@
+{
+ "l1": {
+  "texte": [
+   "Day 14. The roulette picks my {SCP}.",
+   "Day 14... The roulette picks my {SCP}."
+  ],
+  "attendu": "Day 14. The roulette picks my SCP.",
+  "obligatoires": [
+   "day",
+   "roulette",
+   "picks"
+  ]
+ },
+ "l2": {
+  "texte": [
+   "{SCP} nine thirty-nine. With Many Voices.",
+   "{SCP} nine thirty-nine... With Many Voices."
+  ],
+  "attendu": "SCP-939. With many voices.",
+  "obligatoires": [
+   "many",
+   "voices"
+  ]
+ },
+ "n1": {
+  "texte": [
+   "You wake up.",
+   "You... wake up."
+  ],
+  "attendu": "You wake up.",
+  "obligatoires": [
+   "wake"
+  ]
+ },
+ "n2": {
+  "texte": [
+   "New job. Cleaning cells. Bio Zone fourteen.",
+   "New job... Cleaning cells. Bio Zone fourteen."
+  ],
+  "attendu": "New job. Cleaning cells. Bio zone 14.",
+  "obligatoires": [
+   "job",
+   "cleaning",
+   "cells",
+   "zone"
+  ]
+ },
+ "n3": {
+  "texte": [
+   "Access required: level four. Your badge: level zero.",
+   "Access required... level four. Your badge... level zero."
+  ],
+  "attendu": "Access required, level 4. Your badge, level 0.",
+  "obligatoires": [
+   "access",
+   "required",
+   "badge",
+   "level"
+  ]
+ },
+ "n4": {
+  "texte": [
+   "On your wrist, two monitors. They listen to your heart.",
+   "On your wrist... two monitors. They listen to your heart."
+  ],
+  "attendu": "On your wrist, two monitors. They listen to your heart.",
+  "obligatoires": [
+   "wrist",
+   "monitors",
+   "listen",
+   "heart"
+  ]
+ },
+ "n5": {
+  "texte": [
+   "Your flashlight sweeps the cell. Empty. The hatch is open.",
+   "Your flashlight sweeps the cell... Empty. The hatch is open."
+  ],
+  "attendu": "Your flashlight sweeps the cell. Empty. The hatch is open.",
+  "obligatoires": [
+   "flashlight",
+   "cell",
+   "empty",
+   "hatch",
+   "open"
+  ]
+ },
+ "n6": {
+  "texte": [
+   "In the dark... someone calls you. By your first name.",
+   "In the dark, someone calls you... By your first name."
+  ],
+  "attendu": "In the dark, someone calls you. By your first name.",
+  "obligatoires": [
+   "dark",
+   "calls",
+   "first",
+   "name"
+  ]
+ },
+ "n7": {
+  "texte": [
+   "To survive: if a coworker's monitors flatline...",
+   "To survive... if a coworker's monitors flatline..."
+  ],
+  "attendu": "To survive, if a coworker's monitors flatline.",
+  "obligatoires": [
+   "survive",
+   "coworker",
+   "monitors"
+  ]
+ },
+ "n8": {
+  "texte": [
+   "Never listen to their voice again.",
+   "Never listen... to their voice again."
+  ],
+  "attendu": "Never listen to their voice again.",
+  "obligatoires": [
+   "never",
+   "listen",
+   "voice",
+   "again"
+  ]
+ },
+ "n9": {
+  "texte": [
+   "These things copy voices. The voices of their victims.",
+   "These things copy voices... The voices of their victims."
+  ],
+  "attendu": "These things copy voices. The voices of their victims.",
+  "obligatoires": [
+   "things",
+   "copy",
+   "voices",
+   "victims"
+  ]
+ },
+ "n10": {
+  "texte": [
+   "No eyes. Seven feet tall. Red teeth that glow.",
+   "No eyes... Seven feet tall. Red teeth that glow."
+  ],
+  "attendu": "No eyes. 7 feet tall. Red teeth that glow.",
+  "obligatoires": [
+   "eyes",
+   "feet",
+   "tall",
+   "teeth",
+   "glow"
+  ]
+ },
+ "n11": {
+  "texte": [
+   "Class Keter. And they hunt in packs.",
+   "Class Keter... And they hunt in packs."
+  ],
+  "attendu": "Class Keter. And they hunt in packs.",
+  "obligatoires": [
+   "class",
+   "keter",
+   "hunt",
+   "packs"
+  ]
+ },
+ "n12": {
+  "texte": [
+   "Your coworker goes in first.",
+   "Your coworker... goes in first."
+  ],
+  "attendu": "Your coworker goes in first.",
+  "obligatoires": [
+   "coworker",
+   "goes",
+   "first"
+  ]
+ },
+ "n13": {
+  "texte": [
+   "On the screen... her monitors stop. Zero.",
+   "On the screen, her monitors stop... Zero."
+  ],
+  "attendu": "On the screen, her monitors stop. Zero.",
+  "obligatoires": [
+   "screen",
+   "monitors",
+   "stop",
+   "zero"
+  ]
+ },
+ "n14": {
+  "texte": [
+   "Then, on the radio... her voice.",
+   "Then on the radio... her voice."
+  ],
+  "attendu": "Then on the radio, her voice.",
+  "obligatoires": [
+   "radio",
+   "voice"
+  ]
+ },
+ "n15": {
+  "texte": [
+   "She calls you. Again. Closer.",
+   "She calls you... Again. Closer."
+  ],
+  "attendu": "She calls you. Again. Closer.",
+  "obligatoires": [
+   "calls",
+   "again",
+   "closer"
+  ]
+ },
+ "n16": {
+  "texte": [
+   "Three... two...",
+   "Three... Two..."
+  ],
+  "attendu": "3, 2...",
+  "obligatoires": [
+   "3",
+   "2"
+  ]
+ },
+ "n17": {
+  "texte": [
+   "In the doorway... that's not her.",
+   "In the doorway, that's not... her."
+  ],
+  "attendu": "In the doorway, that's not her.",
+  "obligatoires": [
+   "doorway",
+   "not",
+   "her"
+  ]
+ },
+ "n18": {
+  "texte": [
+   "Your cup falls. Clack. And behind the door... the same sound.",
+   "Your cup falls... Clack. And behind the door, the same sound."
+  ],
+  "attendu": "Your cup falls. Clack. And behind the door, the same sound.",
+  "obligatoires": [
+   "cup",
+   "falls",
+   "behind",
+   "door",
+   "sound"
+  ]
+ },
+ "n19": {
+  "texte": [
+   "And you? Do you answer... or stay silent?",
+   "And you? Do you answer, or stay silent?"
+  ],
+  "attendu": "And you? Do you answer or stay silent?",
+  "obligatoires": [
+   "you",
+   "answer",
+   "silent"
+  ],
+  "question": true
+ },
+ "f1": {
+  "texte": [
+   "Okay... I survived day 14. Which {SCP} are you throwing at me tomorrow? Tell me in the comments.",
+   "Okay. I survived day 14... Which {SCP} are you throwing at me tomorrow? Tell me in the comments."
+  ],
+  "attendu": "Okay, I survived day 14. Which SCP are you throwing at me tomorrow? Tell me in the comments.",
+  "obligatoires": [
+   "survived",
+   "day",
+   "tomorrow",
+   "comments"
+  ]
+ },
+ "blocs": [
+  [
+   "l1"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "n1",
+   "n2"
+  ],
+  [
+   "n3"
+  ],
+  [
+   "n4"
+  ],
+  [
+   "n5",
+   "n6"
+  ],
+  [
+   "n7",
+   "n8"
+  ],
+  [
+   "n9"
+  ],
+  [
+   "n10",
+   "n11"
+  ],
+  [
+   "n12",
+   "n13"
+  ],
+  [
+   "n14",
+   "n15"
+  ],
+  [
+   "n16"
+  ],
+  [
+   "n17"
+  ],
+  [
+   "n18"
+  ],
+  [
+   "n19"
+  ],
+  [
+   "f1"
+  ]
+ ]
+}
