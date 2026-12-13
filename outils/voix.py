@@ -52,8 +52,8 @@ class Chatterbox:
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
         torch.set_num_threads(os.cpu_count() or 2)
         t3 = os.environ.get("SCP_T3")          # "v3" = Chatterbox Multilingual V3 (a valider a l'ecoute avant d'en faire le defaut)
-        self.m = (ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", "cpu", t3_model=t3) if t3
-                  else ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", "cpu"))
+        self.m = (ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", os.environ.get("SCP_DEVICE", "cpu"), t3_model=t3) if t3
+                  else ChatterboxMultilingualTTS.from_local(f"{MODELES}/chatterbox", os.environ.get("SCP_DEVICE", "cpu")))
         self.m.prepare_conditionals(REF, exaggeration=exaggeration)
         self.sr, self.ex, self.cfg = self.m.sr, exaggeration, cfg
     def dire(self, texte):
@@ -93,7 +93,8 @@ def norm(s):
 
 def transcrire(a):
     st = rec.create_stream()
-    if st.has_option('max_tokens_per_second'): st.set_option('max_tokens_per_second', '25')  # sinon fins de phrases coupees
+    try: st.set_option('max_tokens_per_second', '25')  # sinon fins de phrases coupees (has_option ment avec sherpa-onnx 2.x)
+    except Exception: pass
     st.accept_waveform(SR, a.astype(np.float32)); rec.decode_stream(st)
     return st.result.text.strip()
 
