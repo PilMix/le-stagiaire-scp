@@ -66,3 +66,15 @@ Un profil de navigateur **par langue**, piloté par Playwright MCP (gratuit, Mic
 - **Légendes TikTok : une publication programmée ne peut plus être modifiée.** Coller la légende en une fois (pas de frappe
   rapide ligne par ligne, qui perd des lignes), puis **relire la légende entière à l'écran** (accroche, phrase d'envoi,
   4 hashtags, crédits) avant de cliquer sur « Programmer ». Si elle est incomplète : corriger avant, jamais après.
+
+## Planning vacances (décision de l'utilisateur du 14/12/2026, prime sur « Programme les vidéos en attente »)
+Le jour N sort en EN le (N+1)/12 à 00h30 et en FR le (N+1)/12 à 18h30.
+- **Du 14/12 au 17/12** : le passage publie du soir programme **uniquement le jour dont le numéro est la date du jour**
+  (14/12 → jour 14, 15/12 → jour 15, 16/12 → jour 16, 17/12 → jour 17), EN d'abord puis FR, sur les 3 plateformes.
+  Les autres lignes « a publier » attendent, même si elles sont prêtes.
+- **18/12** : le passage publie de 21h ne programme rien. L'utilisateur lance lui-même le gros lot (jours 18 à 23).
+- **Du 19/12 au 23/12** : le passage publie ne programme rien. S'il reste une ligne « a publier », il la signale dans le
+  journal sans la programmer. Les passages commentaires continuent comme d'habitude.
+- **23/12** : le dernier passage (commentaires en) ajoute au journal un compte rendu de la semaine du 19 au 23 :
+  ce qui est sorti sur chaque plateforme et ce qui a échoué.
+- **À partir du 24/12** : retour au fonctionnement normal. Cette section ne s'applique plus.
